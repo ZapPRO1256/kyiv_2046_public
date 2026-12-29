@@ -1,0 +1,1774 @@
+{
+  "generated_at": "2026-12-29T19:00:04+02:00",
+  "download_date": "2026-12-29",
+  "timezone": "Europe/Kyiv",
+  "note": "ArcGIS layers are exported in WGS84 (EPSG:4326) with geometryPrecision=6 (~0.1 m). Static files are stored as downloaded, except for gzip compression where marked.",
+  "sources": [
+    {
+      "id": "districts",
+      "group": "base",
+      "path": "base/districts.geojson.gz",
+      "kind": "arcgis",
+      "format": "geojson",
+      "compression": "gzip",
+      "count": 11,
+      "expected_count": 11,
+      "stored_bytes": 48576,
+      "uncompressed_bytes": 157682,
+      "sha256": "dc9aa4a693675c8e0ed8dc3e017bea71511ab2f0638951a26b5cd8946380265d",
+      "bbox": {
+        "lon_min": 30.236199,
+        "lat_min": 50.213023,
+        "lon_max": 30.82643,
+        "lat_max": 50.590896
+      },
+      "dataset_title": "Адресний реєстр",
+      "dataset_urls": [
+        "https://data.gov.ua/dataset/f158362b-afad-40eb-b8f3-3f28e4296bb3"
+      ],
+      "resource_url": "https://gis.kyivcity.gov.ua/server/rest/services/KYIV_API/%D0%90%D0%B4%D1%80%D0%B5%D1%81%D0%B8_%D0%BF%D0%BE%D0%BB%D1%96/FeatureServer/1/query",
+      "note": "Шар 'Райони' сервісу Адреси_полі — 11 адміністративних районів Києва.",
+      "license": "CC BY 4.0",
+      "fetched_at": "2026-12-29T18:51:37+02:00",
+      "features_with_geometry": 11,
+      "count_from_service": 11,
+      "arcgis_layer_url": "https://gis.kyivcity.gov.ua/server/rest/services/KYIV_API/%D0%90%D0%B4%D1%80%D0%B5%D1%81%D0%B8_%D0%BF%D0%BE%D0%BB%D1%96/FeatureServer/1",
+      "service": "KYIV_API/Адреси_полі",
+      "layer": 1,
+      "where": "1=1"
+    },
+    {
+      "id": "streets",
+      "group": "base",
+      "path": "base/streets.geojson.gz",
+      "kind": "arcgis",
+      "format": "geojson",
+      "compression": "gzip",
+      "count": 2896,
+      "expected_count": 2896,
+      "stored_bytes": 504868,
+      "uncompressed_bytes": 2175962,
+      "sha256": "e7109b0a03f1cbef0752267f7c8c562b76e46248317775471be4efb6d26fa1c6",
+      "bbox": {
+        "lon_min": 30.235125,
+        "lat_min": 50.211271,
+        "lon_max": 30.78113,
+        "lat_max": 50.584558
+      },
+      "dataset_title": "Адресний реєстр",
+      "dataset_urls": [
+        "https://data.gov.ua/dataset/f158362b-afad-40eb-b8f3-3f28e4296bb3"
+      ],
+      "resource_url": "https://gis.kyivcity.gov.ua/server/rest/services/KYIV_API/%D0%90%D0%B4%D1%80%D0%B5%D1%81%D0%B8/FeatureServer/1/query",
+      "note": "Шар 'Вулиці' сервісу Адреси — осьовий каркас вулиць Києва. Поле Shape__Length виключено: запит із ним повертає ArcGIS 400.",
+      "license": "CC BY 4.0",
+      "fetched_at": "2026-12-29T19:00:04+02:00",
+      "features_with_geometry": 2896,
+      "count_from_service": 2896,
+      "arcgis_layer_url": "https://gis.kyivcity.gov.ua/server/rest/services/KYIV_API/%D0%90%D0%B4%D1%80%D0%B5%D1%81%D0%B8/FeatureServer/1",
+      "service": "KYIV_API/Адреси",
+      "layer": 1,
+      "where": "1=1"
+    },
+    {
+      "id": "address_points",
+      "group": "buildings",
+      "path": "buildings/address_points.geojson.gz",
+      "kind": "arcgis",
+      "format": "geojson",
+      "compression": "gzip",
+      "count": 46740,
+      "expected_count": 46740,
+      "stored_bytes": 6304468,
+      "uncompressed_bytes": 40003833,
+      "sha256": "1feb794b4b7333ff9088dfbfd9e2bb84c6dc8e8ccb5c638fdb4491adca81e64d",
+      "bbox": {
+        "lon_min": 30.245474,
+        "lat_min": 50.240931,
+        "lon_max": 30.777278,
+        "lat_max": 50.585729
+      },
+      "dataset_title": "Адресний реєстр",
+      "dataset_urls": [
+        "https://data.gov.ua/dataset/f158362b-afad-40eb-b8f3-3f28e4296bb3"
+      ],
+      "resource_url": "https://gis.kyivcity.gov.ua/server/rest/services/KYIV_API/%D0%90%D0%B4%D1%80%D0%B5%D1%81%D0%B8/FeatureServer/0/query",
+      "note": "Шар 'Повна адреса (геокодер)' — адресні точки з addrcode/buildcode, повною адресою та районом.",
+      "license": "CC BY 4.0",
+      "fetched_at": "2026-12-29T18:51:37+02:00",
+      "features_with_geometry": 46740,
+      "count_from_service": 46740,
+      "arcgis_layer_url": "https://gis.kyivcity.gov.ua/server/rest/services/KYIV_API/%D0%90%D0%B4%D1%80%D0%B5%D1%81%D0%B8/FeatureServer/0",
+      "service": "KYIV_API/Адреси",
+      "layer": 0,
+      "where": "1=1"
+    },
+    {
+      "id": "buildings",
+      "group": "buildings",
+      "path": "buildings/buildings.geojson.gz",
+      "kind": "arcgis",
+      "format": "geojson",
+      "compression": "gzip",
+      "count": 211403,
+      "expected_count": 211403,
+      "stored_bytes": 26199679,
+      "uncompressed_bytes": 230567603,
+      "sha256": "2233d6dc392105252eb1b3354bbe687eff32ee600f010db0253c2bdbd1627514",
+      "bbox": {
+        "lon_min": 30.241355,
+        "lat_min": 50.225826,
+        "lon_max": 30.812621,
+        "lat_max": 50.585752
+      },
+      "dataset_title": "Адресний реєстр",
+      "dataset_urls": [
+        "https://data.gov.ua/dataset/f158362b-afad-40eb-b8f3-3f28e4296bb3"
+      ],
+      "resource_url": "https://gis.kyivcity.gov.ua/server/rest/services/KYIV_API/%D0%90%D0%B4%D1%80%D0%B5%D1%81%D0%B8_%D0%BF%D0%BE%D0%BB%D1%96/FeatureServer/0/query",
+      "note": "Шар 'Будівлі' — 211 403 полігони будівель і споруд з типом, поверховістю, матеріалом, станом, адресою та районом.",
+      "license": "CC BY 4.0",
+      "fetched_at": "2026-12-29T18:51:37+02:00",
+      "features_with_geometry": 211403,
+      "count_from_service": 211403,
+      "arcgis_layer_url": "https://gis.kyivcity.gov.ua/server/rest/services/KYIV_API/%D0%90%D0%B4%D1%80%D0%B5%D1%81%D0%B8_%D0%BF%D0%BE%D0%BB%D1%96/FeatureServer/0",
+      "service": "KYIV_API/Адреси_полі",
+      "layer": 0,
+      "where": "1=1"
+    },
+    {
+      "id": "buildings_communal",
+      "group": "buildings",
+      "path": "buildings/communal_property.csv.gz",
+      "kind": "static",
+      "format": "csv",
+      "compression": "gzip",
+      "count": 17303,
+      "expected_count": 17303,
+      "stored_bytes": 1008793,
+      "uncompressed_bytes": 12659947,
+      "sha256": "92082e7c11b94a899d0b5fba4a277a41f4d816336f89ec39767fb64c3a872193",
+      "bbox": null,
+      "dataset_title": "Перелік об’єктів комунальної власності",
+      "dataset_urls": [
+        "https://data.gov.ua/dataset/cd8b20a0-cd11-41f0-b80c-9645f5f9cc67"
+      ],
+      "resource_url": "https://dkv.kyivcity.gov.ua/DataReports/%D0%9E%D0%BF%D1%80%D0%B8%D0%BB%D1%8E%D0%B4%D0%BD%D0%B5%D0%BD%D0%BD%D1%8F/buildings.csv",
+      "note": "17 303 об'єкти комунальної власності: власник, балансоутримувач, площа, призначення, стан. Без координат — прив'язується через адресу/ідентифікатор.",
+      "license": "CC BY 4.0",
+      "fetched_at": "2026-12-29T18:51:37+02:00",
+      "rows_with_coords": 0,
+      "coordinate_columns": null
+    },
+    {
+      "id": "buildings_communal_schema",
+      "group": "buildings",
+      "path": "buildings/communal_property_schema.csv",
+      "kind": "static",
+      "format": "csv",
+      "compression": "none",
+      "count": 35,
+      "expected_count": null,
+      "stored_bytes": 12766,
+      "uncompressed_bytes": 12766,
+      "sha256": "0409ca283915bd4074aa3bd952d0bb8c74bf60925c227bfe888b007799b31263",
+      "bbox": null,
+      "dataset_title": "Перелік об’єктів комунальної власності",
+      "dataset_urls": [
+        "https://data.gov.ua/dataset/cd8b20a0-cd11-41f0-b80c-9645f5f9cc67"
+      ],
+      "resource_url": "https://data.gov.ua/dataset/cd8b20a0-cd11-41f0-b80c-9645f5f9cc67/resource/c006a93c-d54e-47c1-ab03-447bcde0e636/download/schema_buildings.csv",
+      "note": "Схема/словник полів для buildings.csv.",
+      "license": "CC BY 4.0",
+      "fetched_at": "2026-12-29T18:51:37+02:00",
+      "rows_with_coords": 0,
+      "coordinate_columns": null
+    },
+    {
+      "id": "address_registry_csv",
+      "group": "buildings",
+      "path": "buildings/address_registry.csv.gz",
+      "kind": "static",
+      "format": "csv",
+      "compression": "gzip",
+      "count": 47329,
+      "expected_count": 47329,
+      "stored_bytes": 498588,
+      "uncompressed_bytes": 21277366,
+      "sha256": "14e95780347e22fa5175d50fd37226d37b23cb09d50816c57bf7ede148a22397",
+      "bbox": null,
+      "dataset_title": "Адресний реєстр",
+      "dataset_urls": [
+        "https://data.gov.ua/dataset/f158362b-afad-40eb-b8f3-3f28e4296bb3"
+      ],
+      "resource_url": "https://data.gov.ua/dataset/f158362b-afad-40eb-b8f3-3f28e4296bb3/resource/b5668ee4-f02f-4df9-9c21-e14108785d7a/download/register.csv",
+      "note": "47 329 записів адресного реєстру (рішення, статус, кадастровий номер). Без координат; геометрія — в address_points/buildings.",
+      "license": "CC BY 4.0",
+      "fetched_at": "2026-12-29T18:51:37+02:00",
+      "rows_with_coords": 0,
+      "coordinate_columns": null
+    },
+    {
+      "id": "stops_json",
+      "group": "transport",
+      "path": "transport/stops.json.gz",
+      "kind": "static",
+      "format": "json",
+      "compression": "gzip",
+      "count": 2990,
+      "expected_count": 2990,
+      "stored_bytes": 127052,
+      "uncompressed_bytes": 3236639,
+      "sha256": "bb1bb72b7526e14523bf6a33e32c54ee13ade5d7ddd6d6285e0c28a96aa977c1",
+      "bbox": {
+        "lon_min": 30.2807776837,
+        "lat_min": 50.2264505543,
+        "lon_max": 30.7759926602,
+        "lat_max": 50.566876402
+      },
+      "dataset_title": "Дані про місце розміщення зупинок міського електричного та автомобільного транспорту",
+      "dataset_urls": [
+        "https://data.gov.ua/dataset/5070cf9f-2934-49d0-be37-ec82dfa8425d"
+      ],
+      "resource_url": "https://data.gov.ua/dataset/5070cf9f-2934-49d0-be37-ec82dfa8425d/resource/7063f59c-f625-48e1-9603-7c9b50d54db0/download/31725604_stops.json",
+      "note": "Статичний JSON зупинок (2 990 записів) з uid, code, label, description, lat, lon та адресними полями.",
+      "license": "CC BY 4.0",
+      "fetched_at": "2026-12-29T18:51:37+02:00",
+      "records_with_coords": 2990
+    },
+    {
+      "id": "stops_gis",
+      "group": "transport",
+      "path": "transport/stops_gis.geojson.gz",
+      "kind": "arcgis",
+      "format": "geojson",
+      "compression": "gzip",
+      "count": 3239,
+      "expected_count": 3239,
+      "stored_bytes": 285532,
+      "uncompressed_bytes": 1046116,
+      "sha256": "1a8d0f4af5fc771e3c0561c00e72725b88e863816ca265e83702bbd6a586f181",
+      "bbox": {
+        "lon_min": 30.280753,
+        "lat_min": 50.226512,
+        "lon_max": 30.791737,
+        "lat_max": 50.620543
+      },
+      "dataset_title": "Дані про місце розміщення зупинок міського електричного та автомобільного транспорту",
+      "dataset_urls": [
+        "https://data.gov.ua/dataset/5070cf9f-2934-49d0-be37-ec82dfa8425d"
+      ],
+      "resource_url": "https://gis.kyivcity.gov.ua/server/rest/services/KYIV_API/transport_public/FeatureServer/0/query",
+      "note": "Актуальний точковий шар зупинок із сервісу transport_public (3 239 точок).",
+      "license": "CC BY 4.0",
+      "fetched_at": "2026-12-29T18:51:37+02:00",
+      "features_with_geometry": 3239,
+      "count_from_service": 3239,
+      "arcgis_layer_url": "https://gis.kyivcity.gov.ua/server/rest/services/KYIV_API/transport_public/FeatureServer/0",
+      "service": "KYIV_API/transport_public",
+      "layer": 0,
+      "where": "1=1"
+    },
+    {
+      "id": "gtfs_static",
+      "group": "transport",
+      "path": "transport/gtfs_static.zip",
+      "kind": "static",
+      "format": "zip",
+      "compression": "none",
+      "count": null,
+      "expected_count": null,
+      "stored_bytes": 1343314,
+      "uncompressed_bytes": 1343314,
+      "sha256": "8767acf06540aeeeee3b57e3ec12fa897d85fdfb7bd6ab535f2ce015bc395b32",
+      "bbox": null,
+      "dataset_title": "Розклад руху міського електричного та автомобільного транспорту",
+      "dataset_urls": [
+        "https://data.gov.ua/dataset/ffcfe39a-1c8f-4cc2-8c5e-fc977fe5faf9"
+      ],
+      "resource_url": "http://193.23.225.211:8002/export-gtfs-static",
+      "note": "GTFS Static ZIP (1.3 МБ): agency, routes, stop_times, stops, trips, shapes, calendar, calendar_dates, feed_info.",
+      "license": "CC BY 4.0",
+      "fetched_at": "2026-12-29T18:51:37+02:00",
+      "zip_entries": [
+        {
+          "name": "agency.txt",
+          "size": 215
+        },
+        {
+          "name": "routes.txt",
+          "size": 77691
+        },
+        {
+          "name": "stop_times.txt",
+          "size": 4571412
+        },
+        {
+          "name": "stops.txt",
+          "size": 133326
+        },
+        {
+          "name": "trips.txt",
+          "size": 1054806
+        },
+        {
+          "name": "shapes.txt",
+          "size": 1586887
+        },
+        {
+          "name": "calendar.txt",
+          "size": 55857
+        },
+        {
+          "name": "calendar_dates.txt",
+          "size": 35
+        },
+        {
+          "name": "feed_info.txt",
+          "size": 245
+        }
+      ]
+    },
+    {
+      "id": "routes_csv",
+      "group": "transport",
+      "path": "transport/routes.csv",
+      "kind": "static",
+      "format": "csv",
+      "compression": "none",
+      "count": 96,
+      "expected_count": null,
+      "stored_bytes": 24955,
+      "uncompressed_bytes": 24955,
+      "sha256": "4f47198331d3e11843343384fc8bc0ac30a045774d6a287e88b9ab784573783c",
+      "bbox": null,
+      "dataset_title": "Розклад руху міського електричного та автомобільного транспорту",
+      "dataset_urls": [
+        "https://data.gov.ua/dataset/ffcfe39a-1c8f-4cc2-8c5e-fc977fe5faf9"
+      ],
+      "resource_url": "https://data.gov.ua/dataset/ffcfe39a-1c8f-4cc2-8c5e-fc977fe5faf9/resource/572eb970-8f95-4bd0-b741-132d4141e58f/download/25383769_routes.csv",
+      "note": "Довідник маршрутів (uid, agencyId, shortName, fullName, type, colour).",
+      "license": "CC BY 4.0",
+      "fetched_at": "2026-12-29T18:51:37+02:00",
+      "rows_with_coords": 0,
+      "coordinate_columns": null
+    },
+    {
+      "id": "agency_csv",
+      "group": "transport",
+      "path": "transport/agency.csv",
+      "kind": "static",
+      "format": "csv",
+      "compression": "none",
+      "count": 13,
+      "expected_count": null,
+      "stored_bytes": 2614,
+      "uncompressed_bytes": 2614,
+      "sha256": "1ead4aa63a3831fd218141184b7d6317f1b0c179027b0f24767168569a362789",
+      "bbox": null,
+      "dataset_title": "Розклад руху міського електричного та автомобільного транспорту",
+      "dataset_urls": [
+        "https://data.gov.ua/dataset/ffcfe39a-1c8f-4cc2-8c5e-fc977fe5faf9"
+      ],
+      "resource_url": "https://data.gov.ua/dataset/ffcfe39a-1c8f-4cc2-8c5e-fc977fe5faf9/resource/35cdf578-f2fe-434e-b1cc-41f78372946c/download/agency_2025-08-25.csv",
+      "note": "Довідник перевізників (Київпастранс, метрополітен, фунікулер, метро тощо).",
+      "license": "CC BY 4.0",
+      "fetched_at": "2026-12-29T18:51:37+02:00",
+      "rows_with_coords": 0,
+      "coordinate_columns": null
+    },
+    {
+      "id": "metro_exits",
+      "group": "transport",
+      "path": "transport/metro_exits.geojson.gz",
+      "kind": "arcgis",
+      "format": "geojson",
+      "compression": "gzip",
+      "count": 260,
+      "expected_count": 260,
+      "stored_bytes": 24553,
+      "uncompressed_bytes": 132231,
+      "sha256": "209103e376ee74e885cebf5d8eac122f10915cbea23df105b0c3d005f423781f",
+      "bbox": {
+        "lon_min": 30.354779,
+        "lat_min": 50.366279,
+        "lon_max": 30.695391,
+        "lat_max": 50.522998
+      },
+      "dataset_title": "Дані про місце розміщення зупинок міського електричного та автомобільного транспорту",
+      "dataset_urls": [
+        "https://data.gov.ua/dataset/5070cf9f-2934-49d0-be37-ec82dfa8425d"
+      ],
+      "resource_url": "https://gis.kyivcity.gov.ua/server/rest/services/Transport/KyivMetro/FeatureServer/0/query",
+      "note": "Виходи станцій метрополітену (260 точок).",
+      "license": "CC BY 4.0",
+      "fetched_at": "2026-12-29T18:51:37+02:00",
+      "features_with_geometry": 260,
+      "count_from_service": 260,
+      "arcgis_layer_url": "https://gis.kyivcity.gov.ua/server/rest/services/Transport/KyivMetro/FeatureServer/0",
+      "service": "Transport/KyivMetro",
+      "layer": 0,
+      "where": "1=1"
+    },
+    {
+      "id": "metro_stations",
+      "group": "transport",
+      "path": "transport/metro_stations.geojson.gz",
+      "kind": "arcgis",
+      "format": "geojson",
+      "compression": "gzip",
+      "count": 52,
+      "expected_count": 52,
+      "stored_bytes": 5502,
+      "uncompressed_bytes": 21690,
+      "sha256": "059cbe976baf2571148959603826320456a4fde3c4c7f29ddb47a044aff75f1f",
+      "bbox": {
+        "lon_min": 30.355062,
+        "lat_min": 50.367112,
+        "lon_max": 30.696167,
+        "lat_max": 50.522727
+      },
+      "dataset_title": "Дані про місце розміщення зупинок міського електричного та автомобільного транспорту",
+      "dataset_urls": [
+        "https://data.gov.ua/dataset/5070cf9f-2934-49d0-be37-ec82dfa8425d"
+      ],
+      "resource_url": "https://gis.kyivcity.gov.ua/server/rest/services/Transport/KyivMetro/FeatureServer/1/query",
+      "note": "Станції метрополітену, точкові (52).",
+      "license": "CC BY 4.0",
+      "fetched_at": "2026-12-29T18:51:37+02:00",
+      "features_with_geometry": 52,
+      "count_from_service": 52,
+      "arcgis_layer_url": "https://gis.kyivcity.gov.ua/server/rest/services/Transport/KyivMetro/FeatureServer/1",
+      "service": "Transport/KyivMetro",
+      "layer": 1,
+      "where": "1=1"
+    },
+    {
+      "id": "metro_lines",
+      "group": "transport",
+      "path": "transport/metro_lines.geojson.gz",
+      "kind": "arcgis",
+      "format": "geojson",
+      "compression": "gzip",
+      "count": 98,
+      "expected_count": 98,
+      "stored_bytes": 23944,
+      "uncompressed_bytes": 90778,
+      "sha256": "22da908fc1b4bde0930805884f609fa9cae00679f2b81445093e0bb1bf05eea1",
+      "bbox": {
+        "lon_min": 30.355052,
+        "lat_min": 50.366582,
+        "lon_max": 30.696736,
+        "lat_max": 50.523138
+      },
+      "dataset_title": "Дані про місце розміщення зупинок міського електричного та автомобільного транспорту",
+      "dataset_urls": [
+        "https://data.gov.ua/dataset/5070cf9f-2934-49d0-be37-ec82dfa8425d"
+      ],
+      "resource_url": "https://gis.kyivcity.gov.ua/server/rest/services/Transport/KyivMetro/FeatureServer/2/query",
+      "note": "Лінії метрополітену (98 сегментів).",
+      "license": "CC BY 4.0",
+      "fetched_at": "2026-12-29T18:51:37+02:00",
+      "features_with_geometry": 98,
+      "count_from_service": 98,
+      "arcgis_layer_url": "https://gis.kyivcity.gov.ua/server/rest/services/Transport/KyivMetro/FeatureServer/2",
+      "service": "Transport/KyivMetro",
+      "layer": 2,
+      "where": "1=1"
+    },
+    {
+      "id": "metro_vestibules",
+      "group": "transport",
+      "path": "transport/metro_vestibules.geojson.gz",
+      "kind": "arcgis",
+      "format": "geojson",
+      "compression": "gzip",
+      "count": 76,
+      "expected_count": 76,
+      "stored_bytes": 14662,
+      "uncompressed_bytes": 59161,
+      "sha256": "74dd861fcb731238481816f7ae3fbf453176b1772f46dc498219e380639cfbec",
+      "bbox": {
+        "lon_min": 30.354953,
+        "lat_min": 50.366519,
+        "lon_max": 30.695778,
+        "lat_max": 50.523076
+      },
+      "dataset_title": "Дані про місце розміщення зупинок міського електричного та автомобільного транспорту",
+      "dataset_urls": [
+        "https://data.gov.ua/dataset/5070cf9f-2934-49d0-be37-ec82dfa8425d"
+      ],
+      "resource_url": "https://gis.kyivcity.gov.ua/server/rest/services/Transport/KyivMetro/FeatureServer/3/query",
+      "note": "Вестибюлі станцій метрополітену (76 полігонів).",
+      "license": "CC BY 4.0",
+      "fetched_at": "2026-12-29T18:51:37+02:00",
+      "features_with_geometry": 76,
+      "count_from_service": 76,
+      "arcgis_layer_url": "https://gis.kyivcity.gov.ua/server/rest/services/Transport/KyivMetro/FeatureServer/3",
+      "service": "Transport/KyivMetro",
+      "layer": 3,
+      "where": "1=1"
+    },
+    {
+      "id": "metro_station_polygons",
+      "group": "transport",
+      "path": "transport/metro_station_polygons.geojson.gz",
+      "kind": "arcgis",
+      "format": "geojson",
+      "compression": "gzip",
+      "count": 52,
+      "expected_count": 52,
+      "stored_bytes": 22830,
+      "uncompressed_bytes": 82515,
+      "sha256": "143378e0290ead3fdef35f778d4238fc05f8a736f4426661feb2c9ac6e52d38b",
+      "bbox": {
+        "lon_min": 30.354721,
+        "lat_min": 50.366209,
+        "lon_max": 30.697402,
+        "lat_max": 50.523161
+      },
+      "dataset_title": "Дані про місце розміщення зупинок міського електричного та автомобільного транспорту",
+      "dataset_urls": [
+        "https://data.gov.ua/dataset/5070cf9f-2934-49d0-be37-ec82dfa8425d"
+      ],
+      "resource_url": "https://gis.kyivcity.gov.ua/server/rest/services/Transport/KyivMetro/FeatureServer/4/query",
+      "note": "Станції метрополітену, полігональні (52).",
+      "license": "CC BY 4.0",
+      "fetched_at": "2026-12-29T18:51:37+02:00",
+      "features_with_geometry": 52,
+      "count_from_service": 52,
+      "arcgis_layer_url": "https://gis.kyivcity.gov.ua/server/rest/services/Transport/KyivMetro/FeatureServer/4",
+      "service": "Transport/KyivMetro",
+      "layer": 4,
+      "where": "1=1"
+    },
+    {
+      "id": "funicular_stations",
+      "group": "transport",
+      "path": "transport/funicular_stations.geojson.gz",
+      "kind": "arcgis",
+      "format": "geojson",
+      "compression": "gzip",
+      "count": 2,
+      "expected_count": 2,
+      "stored_bytes": 476,
+      "uncompressed_bytes": 878,
+      "sha256": "ac7c188b1ee7e3570a16a63df4a26bfa6e2dddd0503d61ee19432c91eb2aaecd",
+      "bbox": {
+        "lon_min": 30.522886,
+        "lat_min": 50.45691,
+        "lon_max": 30.524257,
+        "lat_max": 50.458664
+      },
+      "dataset_title": "Дані про місце розміщення зупинок міського електричного та автомобільного транспорту",
+      "dataset_urls": [
+        "https://data.gov.ua/dataset/5070cf9f-2934-49d0-be37-ec82dfa8425d"
+      ],
+      "resource_url": "https://gis.kyivcity.gov.ua/server/rest/services/Transport/KyivFunicular/FeatureServer/0/query",
+      "note": "Станції Київського фунікулеру (2 точки).",
+      "license": "CC BY 4.0",
+      "fetched_at": "2026-12-29T18:51:37+02:00",
+      "features_with_geometry": 2,
+      "count_from_service": 2,
+      "arcgis_layer_url": "https://gis.kyivcity.gov.ua/server/rest/services/Transport/KyivFunicular/FeatureServer/0",
+      "service": "Transport/KyivFunicular",
+      "layer": 0,
+      "where": "1=1"
+    },
+    {
+      "id": "funicular_line",
+      "group": "transport",
+      "path": "transport/funicular_line.geojson.gz",
+      "kind": "arcgis",
+      "format": "geojson",
+      "compression": "gzip",
+      "count": 2,
+      "expected_count": 2,
+      "stored_bytes": 727,
+      "uncompressed_bytes": 1750,
+      "sha256": "09ff17ce7c9b3d12bb34f76141b1c7f8bf71ed1e07c9fdc36b4a84f702a0f11a",
+      "bbox": {
+        "lon_min": 30.522837,
+        "lat_min": 50.456849,
+        "lon_max": 30.524326,
+        "lat_max": 50.458745
+      },
+      "dataset_title": "Дані про місце розміщення зупинок міського електричного та автомобільного транспорту",
+      "dataset_urls": [
+        "https://data.gov.ua/dataset/5070cf9f-2934-49d0-be37-ec82dfa8425d"
+      ],
+      "resource_url": "https://gis.kyivcity.gov.ua/server/rest/services/Transport/KyivFunicular/FeatureServer/1/query",
+      "note": "Лінія Київського фунікулеру (2 сегменти).",
+      "license": "CC BY 4.0",
+      "fetched_at": "2026-12-29T18:51:37+02:00",
+      "features_with_geometry": 2,
+      "count_from_service": 2,
+      "arcgis_layer_url": "https://gis.kyivcity.gov.ua/server/rest/services/Transport/KyivFunicular/FeatureServer/1",
+      "service": "Transport/KyivFunicular",
+      "layer": 1,
+      "where": "1=1"
+    },
+    {
+      "id": "city_express_platforms",
+      "group": "transport",
+      "path": "transport/city_express_platforms.geojson.gz",
+      "kind": "arcgis",
+      "format": "geojson",
+      "compression": "gzip",
+      "count": 34,
+      "expected_count": 34,
+      "stored_bytes": 3121,
+      "uncompressed_bytes": 10106,
+      "sha256": "6c062a9763bf8a5a5aa7e1e7146234dd4b62f6f02fe8688832edecebe565e6e9",
+      "bbox": {
+        "lon_min": 30.38899,
+        "lat_min": 50.402806,
+        "lon_max": 30.644688,
+        "lat_max": 50.497708
+      },
+      "dataset_title": "Дані про місце розміщення зупинок міського електричного та автомобільного транспорту",
+      "dataset_urls": [
+        "https://data.gov.ua/dataset/5070cf9f-2934-49d0-be37-ec82dfa8425d"
+      ],
+      "resource_url": "https://gis.kyivcity.gov.ua/server/rest/services/Transport/KyivCityExpress/FeatureServer/0/query",
+      "note": "Платформи Київської кільцевої електрички (34 точки).",
+      "license": "CC BY 4.0",
+      "fetched_at": "2026-12-29T18:51:37+02:00",
+      "features_with_geometry": 34,
+      "count_from_service": 34,
+      "arcgis_layer_url": "https://gis.kyivcity.gov.ua/server/rest/services/Transport/KyivCityExpress/FeatureServer/0",
+      "service": "Transport/KyivCityExpress",
+      "layer": 0,
+      "where": "1=1"
+    },
+    {
+      "id": "city_express_line",
+      "group": "transport",
+      "path": "transport/city_express_line.geojson.gz",
+      "kind": "arcgis",
+      "format": "geojson",
+      "compression": "gzip",
+      "count": 80,
+      "expected_count": 80,
+      "stored_bytes": 30260,
+      "uncompressed_bytes": 120205,
+      "sha256": "eb8e0b5e185e3e5e6c7ed3175ed1687d1edb4a42114a54203841df6fcc9ac74b",
+      "bbox": {
+        "lon_min": 30.38869,
+        "lat_min": 50.40255,
+        "lon_max": 30.648257,
+        "lat_max": 50.499725
+      },
+      "dataset_title": "Дані про місце розміщення зупинок міського електричного та автомобільного транспорту",
+      "dataset_urls": [
+        "https://data.gov.ua/dataset/5070cf9f-2934-49d0-be37-ec82dfa8425d"
+      ],
+      "resource_url": "https://gis.kyivcity.gov.ua/server/rest/services/Transport/KyivCityExpress/FeatureServer/1/query",
+      "note": "Лінія Київської кільцевої електрички (80 сегментів).",
+      "license": "CC BY 4.0",
+      "fetched_at": "2026-12-29T18:51:37+02:00",
+      "features_with_geometry": 80,
+      "count_from_service": 80,
+      "arcgis_layer_url": "https://gis.kyivcity.gov.ua/server/rest/services/Transport/KyivCityExpress/FeatureServer/1",
+      "service": "Transport/KyivCityExpress",
+      "layer": 1,
+      "where": "1=1"
+    },
+    {
+      "id": "fast_tram_lines",
+      "group": "transport",
+      "path": "transport/fast_tram_lines.geojson.gz",
+      "kind": "arcgis",
+      "format": "geojson",
+      "compression": "gzip",
+      "count": 18,
+      "expected_count": 18,
+      "stored_bytes": 5675,
+      "uncompressed_bytes": 21589,
+      "sha256": "30c784eff758fd2c620abd908f803184d067758e7135c31a75916bb603a04525",
+      "bbox": {
+        "lon_min": 30.36743,
+        "lat_min": 50.407245,
+        "lon_max": 30.610117,
+        "lat_max": 50.532543
+      },
+      "dataset_title": "Розклад руху міського електричного та автомобільного транспорту",
+      "dataset_urls": [
+        "https://data.gov.ua/dataset/ffcfe39a-1c8f-4cc2-8c5e-fc977fe5faf9"
+      ],
+      "resource_url": "https://gis.kyivcity.gov.ua/server/rest/services/Transport/Transport_base_v3_web/FeatureServer/5/query",
+      "note": "Лінії швидкісного трамваю (18).",
+      "license": "CC BY 4.0",
+      "fetched_at": "2026-12-29T18:51:37+02:00",
+      "features_with_geometry": 18,
+      "count_from_service": 18,
+      "arcgis_layer_url": "https://gis.kyivcity.gov.ua/server/rest/services/Transport/Transport_base_v3_web/FeatureServer/5",
+      "service": "Transport/Transport_base_v3_web",
+      "layer": 5,
+      "where": "1=1"
+    },
+    {
+      "id": "fast_tram_stops",
+      "group": "transport",
+      "path": "transport/fast_tram_stops.geojson.gz",
+      "kind": "arcgis",
+      "format": "geojson",
+      "compression": "gzip",
+      "count": 47,
+      "expected_count": 47,
+      "stored_bytes": 3931,
+      "uncompressed_bytes": 19072,
+      "sha256": "d036585154757bafcc3d6918bd8edcf9ed06c0bdb231cf5af0bf53b6b158afa9",
+      "bbox": {
+        "lon_min": 30.374169,
+        "lat_min": 50.407261,
+        "lon_max": 30.609546,
+        "lat_max": 50.530174
+      },
+      "dataset_title": "Розклад руху міського електричного та автомобільного транспорту",
+      "dataset_urls": [
+        "https://data.gov.ua/dataset/ffcfe39a-1c8f-4cc2-8c5e-fc977fe5faf9"
+      ],
+      "resource_url": "https://gis.kyivcity.gov.ua/server/rest/services/Transport/Transport_base_v3_web/FeatureServer/6/query",
+      "note": "Зупинки/станції швидкісного трамваю (47 полігонів).",
+      "license": "CC BY 4.0",
+      "fetched_at": "2026-12-29T18:51:37+02:00",
+      "features_with_geometry": 47,
+      "count_from_service": 47,
+      "arcgis_layer_url": "https://gis.kyivcity.gov.ua/server/rest/services/Transport/Transport_base_v3_web/FeatureServer/6",
+      "service": "Transport/Transport_base_v3_web",
+      "layer": 6,
+      "where": "1=1"
+    },
+    {
+      "id": "ptks_locations",
+      "group": "transport",
+      "path": "transport/ptks_locations.geojson.gz",
+      "kind": "arcgis",
+      "format": "geojson",
+      "compression": "gzip",
+      "count": 163,
+      "expected_count": 163,
+      "stored_bytes": 10919,
+      "uncompressed_bytes": 115680,
+      "sha256": "ffbdbd41d1673de69638fda9c758550824966bcdeca8133644acce17245157ef",
+      "bbox": {
+        "lon_min": 30.350031,
+        "lat_min": 50.366589,
+        "lon_max": 30.695119,
+        "lat_max": 50.530117
+      },
+      "dataset_title": "Kyiv City GIS — Transport/PTKS_v4_locations",
+      "dataset_urls": [],
+      "resource_url": "https://gis.kyivcity.gov.ua/server/rest/services/Transport/PTKS_v4_locations/FeatureServer/0/query",
+      "note": "Пункти продажу/поповнення транспортних карток (ПТКС), 163 локації. Окремого набору на data.gov.ua не знайдено; шар із транспортного сервісу міста.",
+      "license": "Kyiv City open GIS (no separate data.gov.ua license link found)",
+      "fetched_at": "2026-12-29T18:51:37+02:00",
+      "features_with_geometry": 163,
+      "count_from_service": 163,
+      "arcgis_layer_url": "https://gis.kyivcity.gov.ua/server/rest/services/Transport/PTKS_v4_locations/FeatureServer/0",
+      "service": "Transport/PTKS_v4_locations",
+      "layer": 0,
+      "where": "1=1"
+    },
+    {
+      "id": "parking_lots",
+      "group": "transport",
+      "path": "transport/parking_lots.geojson.gz",
+      "kind": "arcgis",
+      "format": "geojson",
+      "compression": "gzip",
+      "count": 1191,
+      "expected_count": 1191,
+      "stored_bytes": 259426,
+      "uncompressed_bytes": 1531566,
+      "sha256": "0a2a82df2a3418209ccfeeea97aec11c502093e541da425c05b3fdcbb94f06eb",
+      "bbox": {
+        "lon_min": 30.308228,
+        "lat_min": 50.337575,
+        "lon_max": 30.704234,
+        "lat_max": 50.545139
+      },
+      "dataset_title": "Дані про паркування, зокрема розміщення майданчиків, їх операторів, обладнання та функціонування",
+      "dataset_urls": [
+        "https://data.gov.ua/dataset/124386d7-c33b-476c-b99c-c7c1d503d7e5"
+      ],
+      "resource_url": "https://gis.kyivcity.gov.ua/server/rest/services/Parking/%D0%9F%D0%B0%D1%80%D0%BA%D1%83%D0%B2%D0%B0%D0%BB%D1%8C%D0%BD%D1%96_%D0%BC%D0%B0%D0%B9%D0%B4%D0%B0%D0%BD%D1%87%D0%B8%D0%BA%D0%B8/FeatureServer/0/query",
+      "note": "Паркувальні майданчики (1 191 полігон).",
+      "license": "CC BY 4.0",
+      "fetched_at": "2026-12-29T18:51:37+02:00",
+      "features_with_geometry": 1191,
+      "count_from_service": 1191,
+      "arcgis_layer_url": "https://gis.kyivcity.gov.ua/server/rest/services/Parking/%D0%9F%D0%B0%D1%80%D0%BA%D1%83%D0%B2%D0%B0%D0%BB%D1%8C%D0%BD%D1%96_%D0%BC%D0%B0%D0%B9%D0%B4%D0%B0%D0%BD%D1%87%D0%B8%D0%BA%D0%B8/FeatureServer/0",
+      "service": "Parking/Паркувальні_майданчики",
+      "layer": 0,
+      "where": "1=1"
+    },
+    {
+      "id": "parking_spaces",
+      "group": "transport",
+      "path": "transport/parking_spaces.geojson.gz",
+      "kind": "arcgis",
+      "format": "geojson",
+      "compression": "gzip",
+      "count": 115,
+      "expected_count": 115,
+      "stored_bytes": 12055,
+      "uncompressed_bytes": 72831,
+      "sha256": "d3ddeeed380299a80e3680f2315e9557e253806c14397c371b691e9616b65e8e",
+      "bbox": {
+        "lon_min": 30.355196,
+        "lat_min": 50.365713,
+        "lon_max": 30.635488,
+        "lat_max": 50.518533
+      },
+      "dataset_title": "Дані про паркування, зокрема розміщення майданчиків, їх операторів, обладнання та функціонування",
+      "dataset_urls": [
+        "https://data.gov.ua/dataset/124386d7-c33b-476c-b99c-c7c1d503d7e5"
+      ],
+      "resource_url": "https://gis.kyivcity.gov.ua/server/rest/services/Parking/%D0%9F%D0%B0%D1%80%D0%BA%D1%83%D0%B2%D0%B0%D0%BB%D1%8C%D0%BD%D1%96_%D0%BC%D1%96%D1%81%D1%86%D1%8F/FeatureServer/0/query",
+      "note": "Паркувальні місця (115 полігонів) — додатковий шар Parking-сервісу.",
+      "license": "CC BY 4.0",
+      "fetched_at": "2026-12-29T18:51:37+02:00",
+      "features_with_geometry": 115,
+      "count_from_service": 115,
+      "arcgis_layer_url": "https://gis.kyivcity.gov.ua/server/rest/services/Parking/%D0%9F%D0%B0%D1%80%D0%BA%D1%83%D0%B2%D0%B0%D0%BB%D1%8C%D0%BD%D1%96_%D0%BC%D1%96%D1%81%D1%86%D1%8F/FeatureServer/0",
+      "service": "Parking/Паркувальні_місця",
+      "layer": 0,
+      "where": "1=1"
+    },
+    {
+      "id": "parking_zone_1",
+      "group": "transport",
+      "path": "transport/parking_zone_1.geojson.gz",
+      "kind": "arcgis",
+      "format": "geojson",
+      "compression": "gzip",
+      "count": 11,
+      "expected_count": 11,
+      "stored_bytes": 14569,
+      "uncompressed_bytes": 55164,
+      "sha256": "1fd8c0b0362ce069537654b48080c33c6a005f7cd80190018b8a7ad5e535e1bc",
+      "bbox": {
+        "lon_min": 30.448649,
+        "lat_min": 50.402673,
+        "lon_max": 30.563038,
+        "lat_max": 50.486915
+      },
+      "dataset_title": "Дані про паркування, зокрема розміщення майданчиків, їх операторів, обладнання та функціонування",
+      "dataset_urls": [
+        "https://data.gov.ua/dataset/124386d7-c33b-476c-b99c-c7c1d503d7e5"
+      ],
+      "resource_url": "https://gis.kyivcity.gov.ua/server/rest/services/Parking/parkingzones2026/FeatureServer/0/query",
+      "note": "Паркувальна зона 1 (2026), 11 полігонів.",
+      "license": "CC BY 4.0",
+      "fetched_at": "2026-12-29T18:51:37+02:00",
+      "features_with_geometry": 11,
+      "count_from_service": 11,
+      "arcgis_layer_url": "https://gis.kyivcity.gov.ua/server/rest/services/Parking/parkingzones2026/FeatureServer/0",
+      "service": "Parking/parkingzones2026",
+      "layer": 0,
+      "where": "1=1"
+    },
+    {
+      "id": "parking_zone_2",
+      "group": "transport",
+      "path": "transport/parking_zone_2.geojson.gz",
+      "kind": "arcgis",
+      "format": "geojson",
+      "compression": "gzip",
+      "count": 34,
+      "expected_count": 34,
+      "stored_bytes": 57842,
+      "uncompressed_bytes": 208092,
+      "sha256": "96a2096a6f2092d8ef6a880285a336f67faf0d3d9d20e2753b2d590d48ca5f6f",
+      "bbox": {
+        "lon_min": 30.343261,
+        "lat_min": 50.235262,
+        "lon_max": 30.711011,
+        "lat_max": 50.527856
+      },
+      "dataset_title": "Дані про паркування, зокрема розміщення майданчиків, їх операторів, обладнання та функціонування",
+      "dataset_urls": [
+        "https://data.gov.ua/dataset/124386d7-c33b-476c-b99c-c7c1d503d7e5"
+      ],
+      "resource_url": "https://gis.kyivcity.gov.ua/server/rest/services/Parking/parkingzones2026/FeatureServer/1/query",
+      "note": "Паркувальна зона 2 (2026), 34 полігони.",
+      "license": "CC BY 4.0",
+      "fetched_at": "2026-12-29T18:51:37+02:00",
+      "features_with_geometry": 34,
+      "count_from_service": 34,
+      "arcgis_layer_url": "https://gis.kyivcity.gov.ua/server/rest/services/Parking/parkingzones2026/FeatureServer/1",
+      "service": "Parking/parkingzones2026",
+      "layer": 1,
+      "where": "1=1"
+    },
+    {
+      "id": "parking_zone_3",
+      "group": "transport",
+      "path": "transport/parking_zone_3.geojson.gz",
+      "kind": "arcgis",
+      "format": "geojson",
+      "compression": "gzip",
+      "count": 3,
+      "expected_count": 3,
+      "stored_bytes": 78058,
+      "uncompressed_bytes": 269170,
+      "sha256": "659b72cefc96736b37fb4dcc7ee55b11c22b88e983a49151db60c347d060448b",
+      "bbox": {
+        "lon_min": 30.236145,
+        "lat_min": 50.213242,
+        "lon_max": 30.826359,
+        "lat_max": 50.590814
+      },
+      "dataset_title": "Дані про паркування, зокрема розміщення майданчиків, їх операторів, обладнання та функціонування",
+      "dataset_urls": [
+        "https://data.gov.ua/dataset/124386d7-c33b-476c-b99c-c7c1d503d7e5"
+      ],
+      "resource_url": "https://gis.kyivcity.gov.ua/server/rest/services/Parking/parkingzones2026/FeatureServer/2/query",
+      "note": "Паркувальна зона 3 (2026), 3 полігони.",
+      "license": "CC BY 4.0",
+      "fetched_at": "2026-12-29T18:51:37+02:00",
+      "features_with_geometry": 3,
+      "count_from_service": 3,
+      "arcgis_layer_url": "https://gis.kyivcity.gov.ua/server/rest/services/Parking/parkingzones2026/FeatureServer/2",
+      "service": "Parking/parkingzones2026",
+      "layer": 2,
+      "where": "1=1"
+    },
+    {
+      "id": "parking_operators",
+      "group": "transport",
+      "path": "transport/parking_operators.csv",
+      "kind": "static",
+      "format": "csv",
+      "compression": "none",
+      "count": 1,
+      "expected_count": null,
+      "stored_bytes": 582,
+      "uncompressed_bytes": 582,
+      "sha256": "781c264bda7a4123d0996dbf240472ff05c3bf74810adc3f7c9e6ce4e8fe937a",
+      "bbox": null,
+      "dataset_title": "Дані про паркування, зокрема розміщення майданчиків, їх операторів, обладнання та функціонування",
+      "dataset_urls": [
+        "https://data.gov.ua/dataset/124386d7-c33b-476c-b99c-c7c1d503d7e5"
+      ],
+      "resource_url": "https://data.gov.ua/dataset/124386d7-c33b-476c-b99c-c7c1d503d7e5/resource/71e0a043-b314-4b1d-8dfc-317f9d2960c7/download/operators.csv",
+      "note": "Довідник операторів паркування (невеликий CSV).",
+      "license": "CC BY 4.0",
+      "fetched_at": "2026-12-29T18:51:37+02:00",
+      "rows_with_coords": 0,
+      "coordinate_columns": null
+    },
+    {
+      "id": "shelters",
+      "group": "safety",
+      "path": "safety/shelters.geojson.gz",
+      "kind": "arcgis",
+      "format": "geojson",
+      "compression": "gzip",
+      "count": 4779,
+      "expected_count": 4779,
+      "stored_bytes": 671779,
+      "uncompressed_bytes": 4154201,
+      "sha256": "77d681bbedbc62eb948f1498cce54a2b585d4f5251da0aaf2716e733ffecbbb4",
+      "bbox": {
+        "lon_min": 30.245272,
+        "lat_min": 50.299496,
+        "lon_max": 30.72417,
+        "lat_max": 50.568753
+      },
+      "dataset_title": "Дані про розташування захисних споруд цивільного захисту",
+      "dataset_urls": [
+        "https://data.gov.ua/dataset/16026e7a-65dc-48cb-98ec-51fd702b8ef8"
+      ],
+      "resource_url": "https://gis.kyivcity.gov.ua/server/rest/services/KYIV_API/stiykist/FeatureServer/0/query",
+      "note": "Повний шар укриттів (4 779). Зріз 250 рядків із нього лежить у fixtures/sample_raw.json.",
+      "license": "CC BY 4.0",
+      "fetched_at": "2026-12-29T18:51:37+02:00",
+      "features_with_geometry": 4779,
+      "count_from_service": 4779,
+      "arcgis_layer_url": "https://gis.kyivcity.gov.ua/server/rest/services/KYIV_API/stiykist/FeatureServer/0",
+      "service": "KYIV_API/stiykist",
+      "layer": 0,
+      "where": "1=1"
+    },
+    {
+      "id": "points_of_invincibility",
+      "group": "safety",
+      "path": "safety/points_of_invincibility.geojson.gz",
+      "kind": "arcgis",
+      "format": "geojson",
+      "compression": "gzip",
+      "count": 1338,
+      "expected_count": 1338,
+      "stored_bytes": 129103,
+      "uncompressed_bytes": 1223743,
+      "sha256": "ae8f4575d7fb8508e754ce8a107764a6c5a289f10b0f513701e1be0a6c64d614",
+      "bbox": {
+        "lon_min": 30.27899,
+        "lat_min": 50.30018,
+        "lon_max": 30.70161,
+        "lat_max": 50.5677
+      },
+      "dataset_title": "Дані про розташування пунктів обігріву (пунктів незламності) в місті Києві",
+      "dataset_urls": [
+        "https://data.gov.ua/dataset/d6750947-9a0a-4ad5-9f6a-0f5ba2c2a637"
+      ],
+      "resource_url": "https://gis.kyivcity.gov.ua/server/rest/services/KYIV_API/stiykist/FeatureServer/2/query",
+      "note": "Пункти обігріву / пункти незламності (1 338 точок).",
+      "license": "CC BY 4.0",
+      "fetched_at": "2026-12-29T18:51:37+02:00",
+      "features_with_geometry": 1338,
+      "count_from_service": 1338,
+      "arcgis_layer_url": "https://gis.kyivcity.gov.ua/server/rest/services/KYIV_API/stiykist/FeatureServer/2",
+      "service": "KYIV_API/stiykist",
+      "layer": 2,
+      "where": "1=1"
+    },
+    {
+      "id": "buvettes",
+      "group": "amenities",
+      "path": "amenities/buvettes.geojson.gz",
+      "kind": "arcgis",
+      "format": "geojson",
+      "compression": "gzip",
+      "count": 181,
+      "expected_count": 181,
+      "stored_bytes": 20322,
+      "uncompressed_bytes": 152176,
+      "sha256": "e3eff6122c5798c4a3d5f39a329a26574d6e73c20f94f696ef8ceade283730e3",
+      "bbox": {
+        "lon_min": 30.333018,
+        "lat_min": 50.328848,
+        "lon_max": 30.716863,
+        "lat_max": 50.566872
+      },
+      "dataset_title": "Бюветні комплекси, розташовані на території міста Києва",
+      "dataset_urls": [
+        "https://data.gov.ua/dataset/aa653434-69d3-43a3-b609-5a580d48df16"
+      ],
+      "resource_url": "https://gis.kyivcity.gov.ua/server/rest/services/KYIV_API/stiykist/FeatureServer/1/query",
+      "note": "Бюветні комплекси (181 точка).",
+      "license": "CC BY 4.0",
+      "fetched_at": "2026-12-29T18:51:37+02:00",
+      "features_with_geometry": 181,
+      "count_from_service": 181,
+      "arcgis_layer_url": "https://gis.kyivcity.gov.ua/server/rest/services/KYIV_API/stiykist/FeatureServer/1",
+      "service": "KYIV_API/stiykist",
+      "layer": 1,
+      "where": "1=1"
+    },
+    {
+      "id": "green_zones",
+      "group": "amenities",
+      "path": "amenities/green_zones.geojson.gz",
+      "kind": "arcgis",
+      "format": "geojson",
+      "compression": "gzip",
+      "count": 1085,
+      "expected_count": 1085,
+      "stored_bytes": 484195,
+      "uncompressed_bytes": 2529249,
+      "sha256": "326e67bbcc28c6ee13b8582b6409fbe6d1f7b710a65464f74fe112a0c26d85e1",
+      "bbox": {
+        "lon_min": 30.331314,
+        "lat_min": 50.324492,
+        "lon_max": 30.710032,
+        "lat_max": 50.568474
+      },
+      "dataset_title": "Kyiv City GIS — Zelenbud/RZZK",
+      "dataset_urls": [],
+      "resource_url": "https://gis.kyivcity.gov.ua/server/rest/services/Zelenbud/RZZK/FeatureServer/8/query",
+      "note": "Зелені зони, парки, сквери, бульвари Києва (1 085 полігонів; шари 7–11 сервісу містять однаковий набір). Окремого набору на data.gov.ua не знайдено.",
+      "license": "Kyiv City open GIS (no separate data.gov.ua license link found)",
+      "fetched_at": "2026-12-29T18:51:37+02:00",
+      "features_with_geometry": 1085,
+      "count_from_service": 1085,
+      "arcgis_layer_url": "https://gis.kyivcity.gov.ua/server/rest/services/Zelenbud/RZZK/FeatureServer/8",
+      "service": "Zelenbud/RZZK",
+      "layer": 8,
+      "where": "1=1"
+    },
+    {
+      "id": "green_removal_acts",
+      "group": "amenities",
+      "path": "amenities/green_removal_acts.csv.gz",
+      "kind": "static",
+      "format": "csv",
+      "compression": "gzip",
+      "count": 43287,
+      "expected_count": null,
+      "stored_bytes": 969450,
+      "uncompressed_bytes": 35085448,
+      "sha256": "4ef2eb4804df4584b2968973e247dc24682c1a3bdfd7d59377f497a1d5659e46",
+      "bbox": null,
+      "dataset_title": "Дані про зелені насадження, що підлягають видаленню, відповідно до виданих актів обстеження зелених насаджень",
+      "dataset_urls": [
+        "https://data.gov.ua/dataset/9542f0ad-ccf0-43d8-b616-2de4efbc0e08"
+      ],
+      "resource_url": "https://data.gov.ua/dataset/9542f0ad-ccf0-43d8-b616-2de4efbc0e08/resource/21a2e51f-8a69-4898-a7c9-15c3d1246c2e/download/acts.csv",
+      "note": "43 287 рядків: вид, порода, стан, висота, діаметр. Колонки lat/lon присутні, але порожні у 100% рядків — геоприв'язки немає, потрібне геокодування за адресою.",
+      "license": "CC BY 4.0",
+      "fetched_at": "2026-12-29T18:51:37+02:00",
+      "rows_with_coords": 0,
+      "coordinate_columns": [
+        "lat",
+        "lon"
+      ]
+    },
+    {
+      "id": "playgrounds_sport",
+      "group": "amenities",
+      "path": "amenities/playgrounds_sport.json",
+      "kind": "static",
+      "format": "json",
+      "compression": "none",
+      "count": 1164,
+      "expected_count": 1164,
+      "stored_bytes": 707963,
+      "uncompressed_bytes": 707963,
+      "sha256": "af48b25ddadf2eae046b2dc901bb4a72e0427f7c4868779a1256f0cbc72efb27",
+      "bbox": {
+        "lon_min": 30.3279756,
+        "lat_min": 50.3003377,
+        "lon_max": 30.7070768,
+        "lat_max": 50.5677269
+      },
+      "dataset_title": "Дані про дитячі, спортивні та інші майданчики для дозвілля та відпочинку, що перебувають у комунальній власності",
+      "dataset_urls": [
+        "https://data.gov.ua/dataset/d2387032-3158-4257-876b-71ec5cc446d7"
+      ],
+      "resource_url": "https://data.gov.ua/dataset/d2387032-3158-4257-876b-71ec5cc446d7/resource/d2110606-52aa-41e0-a033-f31abb07aa20/download/sportplaygrounds.json",
+      "note": "Спортивні майданчики (1 164 записи з lat/lng; усі в межах Києва).",
+      "license": "CC BY 4.0",
+      "fetched_at": "2026-12-29T18:51:37+02:00",
+      "records_with_coords": 1164
+    },
+    {
+      "id": "playgrounds_all",
+      "group": "amenities",
+      "path": "amenities/playgrounds_all.csv.gz",
+      "kind": "static",
+      "format": "csv",
+      "compression": "gzip",
+      "count": 2997,
+      "expected_count": 2997,
+      "stored_bytes": 116609,
+      "uncompressed_bytes": 2041490,
+      "sha256": "8f5ccc14968012614e4f9e39a19a36d422d7ff9016e02454fc64e66208e9397c",
+      "bbox": {
+        "lon_min": 23.53061,
+        "lat_min": 30.40961,
+        "lon_max": 50.49954,
+        "lat_max": 50.5398323
+      },
+      "dataset_title": "Дані про дитячі, спортивні та інші майданчики для дозвілля та відпочинку, що перебувають у комунальній власності",
+      "dataset_urls": [
+        "https://data.gov.ua/dataset/d2387032-3158-4257-876b-71ec5cc446d7"
+      ],
+      "resource_url": "https://data.gov.ua/dataset/d2387032-3158-4257-876b-71ec5cc446d7/resource/ef08f765-2247-4a0e-a707-1a17b9aa32a5/download/playgrounds.csv",
+      "note": "Усі майданчики: 2 997 рядків, але lat/lon заповнені лише у 979; є аномальні значення (lat=lon=50.49954; 49.36/23.53).",
+      "license": "CC BY 4.0",
+      "fetched_at": "2026-12-29T18:51:37+02:00",
+      "rows_with_coords": 979,
+      "coordinate_columns": [
+        "lat",
+        "lon"
+      ]
+    },
+    {
+      "id": "public_toilets",
+      "group": "amenities",
+      "path": "amenities/public_toilets.csv",
+      "kind": "static",
+      "format": "csv",
+      "compression": "none",
+      "count": 38,
+      "expected_count": 38,
+      "stored_bytes": 25202,
+      "uncompressed_bytes": 25202,
+      "sha256": "d2eb56e7ad12b675b93d1518687775b309d2d3fb7149462207f92d310f3ffd5e",
+      "bbox": {
+        "lon_min": 30.36595,
+        "lat_min": 50.36672,
+        "lon_max": 30.64568,
+        "lat_max": 50.49544
+      },
+      "dataset_title": "Дані про розміщення громадських вбиралень комунальної власності",
+      "dataset_urls": [
+        "https://data.gov.ua/dataset/f37bb647-f3dd-4144-8a57-9674984bf950"
+      ],
+      "resource_url": "https://data.gov.ua/dataset/f37bb647-f3dd-4144-8a57-9674984bf950/resource/ce0a25bb-84b2-49c0-939c-ffad401be0ed/download/37292855_publictoilets.csv",
+      "note": "Громадські вбиральні (38 записів з lat/lon).",
+      "license": "CC BY 4.0",
+      "fetched_at": "2026-12-29T18:51:37+02:00",
+      "rows_with_coords": 38,
+      "coordinate_columns": [
+        "lat",
+        "lon"
+      ]
+    },
+    {
+      "id": "waste_containers",
+      "group": "amenities",
+      "path": "amenities/waste_containers.csv.gz",
+      "kind": "static",
+      "format": "csv",
+      "compression": "gzip",
+      "count": 6796,
+      "expected_count": 6796,
+      "stored_bytes": 188310,
+      "uncompressed_bytes": 2359002,
+      "sha256": "f4a6950c43a2f3f898587b8be7c3a8b625e076480bb7914edc576bf9f81adf8c",
+      "bbox": {
+        "lon_min": 30.16144,
+        "lat_min": 50.261755,
+        "lon_max": 30.755703,
+        "lat_max": 50.58901
+      },
+      "dataset_title": "Дані про місцезнаходження комунальних контейнерів (за категоріями), контейнерних майданчиків, місць прийому небезпечних відходів, вторинної сировини",
+      "dataset_urls": [
+        "https://data.gov.ua/dataset/9dcb49e2-9ae6-42cc-9949-cc841592431d"
+      ],
+      "resource_url": "https://data.gov.ua/dataset/9dcb49e2-9ae6-42cc-9949-cc841592431d/resource/b73bfde7-4497-4204-95ce-9a450138ff62/download/containers.csv",
+      "note": "Контейнери/майданчики: 6 796 рядків, з них 6 746 з lat/lon; 49 порожні, 1 поза межами Києва.",
+      "license": "CC BY 4.0",
+      "fetched_at": "2026-12-29T18:51:37+02:00",
+      "rows_with_coords": 6746,
+      "coordinate_columns": [
+        "lat",
+        "lon"
+      ]
+    },
+    {
+      "id": "waste_landfills",
+      "group": "amenities",
+      "path": "amenities/waste_landfills.csv",
+      "kind": "static",
+      "format": "csv",
+      "compression": "none",
+      "count": 3,
+      "expected_count": 3,
+      "stored_bytes": 3000,
+      "uncompressed_bytes": 3000,
+      "sha256": "cb69cd0a9d9455b1b8327a55150501ddccd0dc07835e832da316da0370dd5b47",
+      "bbox": null,
+      "dataset_title": "Дані про місцезнаходження комунальних об’єктів управління відходами, їх площі та обсяги надходжень",
+      "dataset_urls": [
+        "https://data.gov.ua/dataset/e7e3aab3-5b07-4e07-8a25-afd02931b9f9"
+      ],
+      "resource_url": "https://data.gov.ua/dataset/e7e3aab3-5b07-4e07-8a25-afd02931b9f9/resource/706e87ce-c9b9-4ebf-ad95-a1695014eaba/download/landfill_2025-09-22.csv",
+      "note": "3 записи; колонки landfillLat/landfillLon присутні, але порожні у 100% рядків — координат немає.",
+      "license": "CC BY 4.0",
+      "fetched_at": "2026-12-29T18:51:37+02:00",
+      "rows_with_coords": 0,
+      "coordinate_columns": [
+        "landfillLat",
+        "landfillLon"
+      ]
+    },
+    {
+      "id": "dog_playgrounds",
+      "group": "amenities",
+      "path": "amenities/dog_playgrounds.csv",
+      "kind": "static",
+      "format": "csv",
+      "compression": "none",
+      "count": 58,
+      "expected_count": 58,
+      "stored_bytes": 28167,
+      "uncompressed_bytes": 28167,
+      "sha256": "33f95109bef846572335289dbb9f1a5fdce41489e0af896dc609146ea3155c15",
+      "bbox": {
+        "lon_min": 30.360898,
+        "lat_min": 50.372357,
+        "lon_max": 30.665714,
+        "lat_max": 50.521198
+      },
+      "dataset_title": "Дані про місцезнаходження зон для вигулу домашніх тварин",
+      "dataset_urls": [
+        "https://data.gov.ua/dataset/d2eadf8e-d017-4961-82cf-2fe5f9328744"
+      ],
+      "resource_url": "https://data.gov.ua/dataset/d2eadf8e-d017-4961-82cf-2fe5f9328744/resource/2c7799f5-a9d7-4e2d-8727-520995e90d4d/download/animalplaygrounds.csv",
+      "note": "Зони вигулу тварин (58 записів з lat/lon).",
+      "license": "CC BY 4.0",
+      "fetched_at": "2026-12-29T18:51:37+02:00",
+      "rows_with_coords": 58,
+      "coordinate_columns": [
+        "lat",
+        "lon"
+      ]
+    },
+    {
+      "id": "dog_infrastructure",
+      "group": "amenities",
+      "path": "amenities/dog_infrastructure.csv",
+      "kind": "static",
+      "format": "csv",
+      "compression": "none",
+      "count": 109,
+      "expected_count": 109,
+      "stored_bytes": 48562,
+      "uncompressed_bytes": 48562,
+      "sha256": "1a926fc75659525750ed33b1d1714bab5213aa8d19c4a9d197f24e1034e238ac",
+      "bbox": {
+        "lon_min": 30.332566,
+        "lat_min": 50.373866,
+        "lon_max": 30.678856,
+        "lat_max": 50.517253
+      },
+      "dataset_title": "Дані про місцезнаходження зон для вигулу домашніх тварин",
+      "dataset_urls": [
+        "https://data.gov.ua/dataset/d2eadf8e-d017-4961-82cf-2fe5f9328744"
+      ],
+      "resource_url": "https://data.gov.ua/dataset/d2eadf8e-d017-4961-82cf-2fe5f9328744/resource/cb52a07f-bc88-4ead-9cb2-5451cac69522/download/animalinfrastructure.csv",
+      "note": "Інфраструктура для тварин (109 записів з lat/lon).",
+      "license": "CC BY 4.0",
+      "fetched_at": "2026-12-29T18:51:37+02:00",
+      "rows_with_coords": 109,
+      "coordinate_columns": [
+        "lat",
+        "lon"
+      ]
+    },
+    {
+      "id": "cemeteries",
+      "group": "amenities",
+      "path": "amenities/cemeteries.csv",
+      "kind": "static",
+      "format": "csv",
+      "compression": "none",
+      "count": 30,
+      "expected_count": 30,
+      "stored_bytes": 19547,
+      "uncompressed_bytes": 19547,
+      "sha256": "202c30aa65c971119b888d9e5b3ada528ba72486263dcada2add8efc77b359a6",
+      "bbox": null,
+      "dataset_title": "Реєстр кладовищ у місті Києві",
+      "dataset_urls": [
+        "https://data.gov.ua/dataset/29e55189-ddbe-4fad-8888-10af7a02d5b1"
+      ],
+      "resource_url": "https://data.gov.ua/dataset/29e55189-ddbe-4fad-8888-10af7a02d5b1/resource/c8caf224-c411-443d-8b77-887b58efcab4/download/cemetery.csv",
+      "note": "Кладовища (30 записів), без координат — лише адреси й контакти.",
+      "license": "CC BY 4.0",
+      "fetched_at": "2026-12-29T18:51:37+02:00",
+      "rows_with_coords": 0,
+      "coordinate_columns": null
+    },
+    {
+      "id": "cultural_institutions",
+      "group": "culture",
+      "path": "culture/cultural_institutions.csv",
+      "kind": "static",
+      "format": "csv",
+      "compression": "none",
+      "count": 286,
+      "expected_count": 286,
+      "stored_bytes": 212806,
+      "uncompressed_bytes": 212806,
+      "sha256": "9fe93ff10611cfcc859e814ca3aa983b7175e7c69fbe31668f6da58b8b071f9d",
+      "bbox": {
+        "lon_min": 30.2154,
+        "lat_min": 50.254,
+        "lon_max": 30.8815,
+        "lat_max": 50.5306
+      },
+      "dataset_title": "Перелік закладів культури та закладів освіти сфери культури",
+      "dataset_urls": [
+        "https://data.gov.ua/dataset/aa480723-f78a-4a47-b026-0b485b58ccd9"
+      ],
+      "resource_url": "https://data.gov.ua/dataset/aa480723-f78a-4a47-b026-0b485b58ccd9/resource/3c064bc1-c4f4-476e-adc8-514a3d980037/download/culturalinstitutions.csv",
+      "note": "Заклади культури: 286 записів з lat/lon; 1 точка поза межами (lon 30.8815).",
+      "license": "CC BY 4.0",
+      "fetched_at": "2026-12-29T18:51:37+02:00",
+      "rows_with_coords": 286,
+      "coordinate_columns": [
+        "lat",
+        "lon"
+      ]
+    },
+    {
+      "id": "landmarks",
+      "group": "culture",
+      "path": "culture/landmarks.geojson.gz",
+      "kind": "arcgis",
+      "format": "geojson",
+      "compression": "gzip",
+      "count": 1233,
+      "expected_count": 1233,
+      "stored_bytes": 382935,
+      "uncompressed_bytes": 2474021,
+      "sha256": "aaef07a30a49808351c44c2d8e1b75cfa108ede98598f93ef69d4ade27acf1d2",
+      "bbox": {
+        "lon_min": 30.320511,
+        "lat_min": 50.359985,
+        "lon_max": 30.688027,
+        "lat_max": 50.55664
+      },
+      "dataset_title": "Kyiv City GIS — KYIV_API/landmarks",
+      "dataset_urls": [],
+      "resource_url": "https://gis.kyivcity.gov.ua/server/rest/services/KYIV_API/landmarks/FeatureServer/0/query",
+      "note": "Пам'ятки (1 233 полігони) з назвою, датуванням, статусом, адресою та координатами. Окремого набору на data.gov.ua не знайдено.",
+      "license": "Kyiv City open GIS (no separate data.gov.ua license link found)",
+      "fetched_at": "2026-12-29T18:51:37+02:00",
+      "features_with_geometry": 1232,
+      "count_from_service": 1233,
+      "arcgis_layer_url": "https://gis.kyivcity.gov.ua/server/rest/services/KYIV_API/landmarks/FeatureServer/0",
+      "service": "KYIV_API/landmarks",
+      "layer": 0,
+      "where": "1=1"
+    },
+    {
+      "id": "kindergartens",
+      "group": "education",
+      "path": "education/kindergartens_2026.json.gz",
+      "kind": "static",
+      "format": "json",
+      "compression": "gzip",
+      "count": 555,
+      "expected_count": 555,
+      "stored_bytes": 230475,
+      "uncompressed_bytes": 2256389,
+      "sha256": "29cec2958c8328d9cea0038baee58a4616479b43249b516543cff32c9babdb02",
+      "bbox": {
+        "lon_min": 30.2805535,
+        "lat_min": 50.299189,
+        "lon_max": 30.70829,
+        "lat_max": 50.5687615
+      },
+      "dataset_title": "Дані про заклади дошкільної освіти міста Києва",
+      "dataset_urls": [
+        "https://data.gov.ua/dataset/fdd99776-db0a-481f-ad99-94241d6026bd"
+      ],
+      "resource_url": "https://osvita.kyivcity.gov.ua/v1/kindergartens/list_gr_s?period_start=2026",
+      "note": "555 закладів дошкільної освіти за 2026 рік (period_start=2026); координати в contacts.address.lat/lon.",
+      "license": "CC BY 4.0",
+      "fetched_at": "2026-12-29T18:51:37+02:00",
+      "records_with_coords": 555
+    },
+    {
+      "id": "schools",
+      "group": "education",
+      "path": "education/schools_2019.xlsx",
+      "kind": "static",
+      "format": "xlsx",
+      "compression": "none",
+      "count": null,
+      "expected_count": null,
+      "stored_bytes": 45808,
+      "uncompressed_bytes": 45808,
+      "sha256": "f5893255bc7f9a13ae52df599bfb99c067eec97cb61ac2f62a5e9486745e902e",
+      "bbox": null,
+      "dataset_title": "Перелік закладів загальної середньої освіти міста Києва",
+      "dataset_urls": [
+        "https://data.gov.ua/dataset/69aad4c3-7d20-43af-a627-876d219fc13b"
+      ],
+      "resource_url": "https://data.gov.ua/dataset/69aad4c3-7d20-43af-a627-876d219fc13b/resource/4d34c035-0714-4f59-8726-05a5d9b50da0/download/zzso-komunalni-05-2019.xlsx",
+      "note": "Знімок 2019 року (XLSX): назва, адреса, директор, телефони. Без координат.",
+      "license": "CC BY 4.0",
+      "fetched_at": "2026-12-29T18:51:37+02:00"
+    },
+    {
+      "id": "sport_schools",
+      "group": "education",
+      "path": "education/sport_schools.json",
+      "kind": "static",
+      "format": "json",
+      "compression": "none",
+      "count": 101,
+      "expected_count": 101,
+      "stored_bytes": 67358,
+      "uncompressed_bytes": 67358,
+      "sha256": "dec350aa9c94e2bf38240b8b1420ed51a78a6be4459cbc165e700dd1441db729",
+      "bbox": {
+        "lon_min": 30.3494984,
+        "lat_min": 50.3761275,
+        "lon_max": 30.6776091,
+        "lat_max": 50.5454835
+      },
+      "dataset_title": "Перелік спортивних шкіл у місті Києві",
+      "dataset_urls": [
+        "https://data.gov.ua/dataset/783d3035-1aa6-4bc8-b8ce-6e2eccd55ecd"
+      ],
+      "resource_url": "https://data.gov.ua/dataset/783d3035-1aa6-4bc8-b8ce-6e2eccd55ecd/resource/b04d8c2d-ff29-4912-8e84-71294840cbaa/download/sportschools.json",
+      "note": "Спортивні школи (101 запис з lat/lng).",
+      "license": "CC BY 4.0",
+      "fetched_at": "2026-12-29T18:51:37+02:00",
+      "records_with_coords": 101
+    },
+    {
+      "id": "vet_providers",
+      "group": "education",
+      "path": "education/vet_providers.csv",
+      "kind": "static",
+      "format": "csv",
+      "compression": "none",
+      "count": 18,
+      "expected_count": 18,
+      "stored_bytes": 17773,
+      "uncompressed_bytes": 17773,
+      "sha256": "9a49420204bf8b41e08f3e1a5a6cfdc8a5fb0b37d3cdc28da241bb339234e8f7",
+      "bbox": null,
+      "dataset_title": "Дані про заклади професійної (професійно-технічної) освіти м. Києва",
+      "dataset_urls": [
+        "https://data.gov.ua/dataset/bf4220a7-289a-43c1-83a1-d731934932d1"
+      ],
+      "resource_url": "https://data.gov.ua/dataset/bf4220a7-289a-43c1-83a1-d731934932d1/resource/e3128050-486c-411d-b257-bd08c243be20/download/vetproviders_2026-01-26.csv",
+      "note": "Заклади профосвіти (18 записів), без координат.",
+      "license": "CC BY 4.0",
+      "fetched_at": "2026-12-29T18:51:37+02:00",
+      "rows_with_coords": 0,
+      "coordinate_columns": null
+    },
+    {
+      "id": "temporary_structures",
+      "group": "trade",
+      "path": "trade/temporary_structures.csv.gz",
+      "kind": "static",
+      "format": "csv",
+      "compression": "gzip",
+      "count": 3048,
+      "expected_count": 3048,
+      "stored_bytes": 92003,
+      "uncompressed_bytes": 1962984,
+      "sha256": "25b94bdcb84b732806992286bc5a577ca23aa09dd7aa359ccd463ccd4ce00432",
+      "bbox": null,
+      "dataset_title": "Дані про розміщення тимчасових споруд для провадження підприємницької діяльності",
+      "dataset_urls": [
+        "https://data.gov.ua/dataset/2913745d-1dbd-44fe-a5d7-1e616a837ae8"
+      ],
+      "resource_url": "https://data.gov.ua/dataset/2913745d-1dbd-44fe-a5d7-1e616a837ae8/resource/0640a0e7-0998-4a0d-b3e7-10694f657a93/download/temporaryconstruction_passportbased.csv",
+      "note": "3 048 рядків: власник, тип, площа, паспорт прив'язки. Колонки lat/lon присутні, але порожні у 100% рядків; координати є лише в trade_objects_*.",
+      "license": "CC BY 4.0",
+      "fetched_at": "2026-12-29T18:51:37+02:00",
+      "rows_with_coords": 0,
+      "coordinate_columns": [
+        "lat",
+        "lon"
+      ]
+    },
+    {
+      "id": "temporary_participation",
+      "group": "trade",
+      "path": "trade/temporary_structures_participation.csv.gz",
+      "kind": "static",
+      "format": "csv",
+      "compression": "gzip",
+      "count": 1982,
+      "expected_count": 1982,
+      "stored_bytes": 61088,
+      "uncompressed_bytes": 1275685,
+      "sha256": "79d63de2a9d0c4c1550b9ebd98662209dea787b69dec72c441ecc61368ffda32",
+      "bbox": null,
+      "dataset_title": "Дані про розміщення тимчасових споруд для провадження підприємницької діяльності",
+      "dataset_urls": [
+        "https://data.gov.ua/dataset/2913745d-1dbd-44fe-a5d7-1e616a837ae8"
+      ],
+      "resource_url": "https://data.gov.ua/dataset/2913745d-1dbd-44fe-a5d7-1e616a837ae8/resource/d75204c0-f0f4-451d-96f1-c4c9d8fd1529/download/temporaryconstruction_participationagreement.csv",
+      "note": "1 982 рядки за договорами пайової участі. Колонки lat/lon присутні, але порожні у 100% рядків.",
+      "license": "CC BY 4.0",
+      "fetched_at": "2026-12-29T18:51:37+02:00",
+      "rows_with_coords": 0,
+      "coordinate_columns": [
+        "lat",
+        "lon"
+      ]
+    },
+    {
+      "id": "trade_objects_free",
+      "group": "trade",
+      "path": "trade/trade_objects_free.geojson.gz",
+      "kind": "arcgis",
+      "format": "geojson",
+      "compression": "gzip",
+      "count": 878,
+      "expected_count": 878,
+      "stored_bytes": 52998,
+      "uncompressed_bytes": 379509,
+      "sha256": "53cc480bee48be201542b55b319bfb8a04c07dd9107466421993f23c14d1f139",
+      "bbox": {
+        "lon_min": 30.332527,
+        "lat_min": 50.350489,
+        "lon_max": 30.671646,
+        "lat_max": 50.527133
+      },
+      "dataset_title": "Дані про об'єкти та засоби торгівлі (пересувної, сезонної тощо)",
+      "dataset_urls": [
+        "https://data.gov.ua/dataset/72f3f18f-b357-4cbc-bb31-ee321553624f",
+        "https://data.gov.ua/dataset/2913745d-1dbd-44fe-a5d7-1e616a837ae8"
+      ],
+      "resource_url": "https://gis.kyivcity.gov.ua/server/rest/services/KYIV_API/Prozorro_public/FeatureServer/0/query",
+      "note": "Об'єкти торгівлі/тимчасові споруди зі статусом 'Вільно' (878 точок).",
+      "license": "CC BY 4.0",
+      "fetched_at": "2026-12-29T18:51:37+02:00",
+      "features_with_geometry": 878,
+      "count_from_service": 878,
+      "arcgis_layer_url": "https://gis.kyivcity.gov.ua/server/rest/services/KYIV_API/Prozorro_public/FeatureServer/0",
+      "service": "KYIV_API/Prozorro_public",
+      "layer": 0,
+      "where": "1=1"
+    },
+    {
+      "id": "trade_objects_auctioned",
+      "group": "trade",
+      "path": "trade/trade_objects_auctioned.geojson.gz",
+      "kind": "arcgis",
+      "format": "geojson",
+      "compression": "gzip",
+      "count": 3,
+      "expected_count": 3,
+      "stored_bytes": 745,
+      "uncompressed_bytes": 1685,
+      "sha256": "4bb12a35f0d4a4484e68955c6e2318ba637beceab6cbdb06d4c383f05c6c7649",
+      "bbox": {
+        "lon_min": 30.448663,
+        "lat_min": 50.439757,
+        "lon_max": 30.544951,
+        "lat_max": 50.51292
+      },
+      "dataset_title": "Дані про об'єкти та засоби торгівлі (пересувної, сезонної тощо)",
+      "dataset_urls": [
+        "https://data.gov.ua/dataset/72f3f18f-b357-4cbc-bb31-ee321553624f",
+        "https://data.gov.ua/dataset/2913745d-1dbd-44fe-a5d7-1e616a837ae8"
+      ],
+      "resource_url": "https://gis.kyivcity.gov.ua/server/rest/services/KYIV_API/Prozorro_public/FeatureServer/1/query",
+      "note": "Об'єкти торгівлі/тимчасові споруди, виставлені на аукціон (3 точки).",
+      "license": "CC BY 4.0",
+      "fetched_at": "2026-12-29T18:51:37+02:00",
+      "features_with_geometry": 3,
+      "count_from_service": 3,
+      "arcgis_layer_url": "https://gis.kyivcity.gov.ua/server/rest/services/KYIV_API/Prozorro_public/FeatureServer/1",
+      "service": "KYIV_API/Prozorro_public",
+      "layer": 1,
+      "where": "1=1"
+    },
+    {
+      "id": "trade_objects_leased",
+      "group": "trade",
+      "path": "trade/trade_objects_leased.geojson.gz",
+      "kind": "arcgis",
+      "format": "geojson",
+      "compression": "gzip",
+      "count": 366,
+      "expected_count": 366,
+      "stored_bytes": 32579,
+      "uncompressed_bytes": 268038,
+      "sha256": "6a7ff3d6c2222bedc6f38a5284c38723e65527ae266e723483b0b9dcb2bd61b0",
+      "bbox": {
+        "lon_min": 30.334349,
+        "lat_min": 50.405423,
+        "lon_max": 30.558542,
+        "lat_max": 50.567051
+      },
+      "dataset_title": "Дані про об'єкти та засоби торгівлі (пересувної, сезонної тощо)",
+      "dataset_urls": [
+        "https://data.gov.ua/dataset/72f3f18f-b357-4cbc-bb31-ee321553624f",
+        "https://data.gov.ua/dataset/2913745d-1dbd-44fe-a5d7-1e616a837ae8"
+      ],
+      "resource_url": "https://gis.kyivcity.gov.ua/server/rest/services/KYIV_API/Prozorro_public/FeatureServer/2/query",
+      "note": "Об'єкти торгівлі/тимчасові споруди з укладеним договором (366 точок).",
+      "license": "CC BY 4.0",
+      "fetched_at": "2026-12-29T18:51:37+02:00",
+      "features_with_geometry": 366,
+      "count_from_service": 366,
+      "arcgis_layer_url": "https://gis.kyivcity.gov.ua/server/rest/services/KYIV_API/Prozorro_public/FeatureServer/2",
+      "service": "KYIV_API/Prozorro_public",
+      "layer": 2,
+      "where": "1=1"
+    },
+    {
+      "id": "beaches_schema",
+      "group": "amenities",
+      "path": "amenities/beaches_schema.csv",
+      "kind": "static",
+      "format": "csv",
+      "compression": "none",
+      "count": 50,
+      "expected_count": null,
+      "stored_bytes": 7971,
+      "uncompressed_bytes": 7971,
+      "sha256": "b7d0ffd2ad4cd3aa824525d10e7dbf053a49c9becb92d2a8dd6e51ef602d3154",
+      "bbox": null,
+      "dataset_title": "Перелік муніципальних пляжів Києва",
+      "dataset_urls": [
+        "https://data.gov.ua/dataset/01913668-a2ff-408a-ac62-e1293251a14d"
+      ],
+      "resource_url": "https://data.gov.ua/dataset/01913668-a2ff-408a-ac62-e1293251a14d/resource/d874f41e-b925-4ccc-a3ef-0cb4d8e4a630/download/schema_municipalbeaches.csv",
+      "note": "Тільки схема полів: сам шар municipalBeaches недоступний (див. unavailable.json).",
+      "license": "CC BY 4.0",
+      "fetched_at": "2026-12-29T18:51:37+02:00",
+      "rows_with_coords": 0,
+      "coordinate_columns": null
+    },
+    {
+      "id": "bicycle_network_schema",
+      "group": "transport",
+      "path": "transport/bicycle_network_schema.csv",
+      "kind": "static",
+      "format": "csv",
+      "compression": "none",
+      "count": 22,
+      "expected_count": null,
+      "stored_bytes": 4156,
+      "uncompressed_bytes": 4156,
+      "sha256": "b9c9cf7a8abec767fd8245ef1d6291dfe42c51e4250dd2aa14c38ba7db672047",
+      "bbox": null,
+      "dataset_title": "Велосипедна мережа Києва",
+      "dataset_urls": [
+        "https://data.gov.ua/dataset/d2e37023-5012-4b7c-a401-22f761340d4e"
+      ],
+      "resource_url": "https://data.gov.ua/dataset/d2e37023-5012-4b7c-a401-22f761340d4e/resource/2d03c452-b0e9-4fe7-9d77-3b4ee609dcdb/download/schema_bicyclenetwork.csv",
+      "note": "Тільки схема полів: сам шар bicycleNetwork недоступний (див. unavailable.json).",
+      "license": "CC BY 4.0",
+      "fetched_at": "2026-12-29T18:51:37+02:00",
+      "rows_with_coords": 0,
+      "coordinate_columns": null
+    }
+  ],
+  "unavailable": [
+    {
+      "id": "beaches",
+      "dataset_title": "Перелік муніципальних пляжів Києва",
+      "dataset_url": "https://data.gov.ua/dataset/01913668-a2ff-408a-ac62-e1293251a14d",
+      "resource_url": "https://gis.kyivcity.gov.ua/api/rest/services/%D0%9F%D0%BB%D1%8F%D0%B6%D1%96_%D1%82%D0%B0_%D0%B7%D0%BE%D0%BD%D0%B8_%D0%B2%D1%96%D0%B4%D0%BF%D0%BE%D1%87%D0%B8%D0%BD%D0%BA%D1%83/MapServer/0/query?...&f=geojson",
+      "reason": "HTTP 404 на production-хості gis.kyivcity.gov.ua; оригінальний хост gisserver.kyivcity.gov.ua не резолвиться (NXDOMAIN)."
+    },
+    {
+      "id": "bicycle_network",
+      "dataset_title": "Велосипедна мережа Києва",
+      "dataset_url": "https://data.gov.ua/dataset/d2e37023-5012-4b7c-a401-22f761340d4e",
+      "resource_url": "https://gisserver.kyivcity.gov.ua/mayno/rest/services/KYIV_API/velomap/MapServer/0/query?where=1%3D1&outFields=*&outSR=4326&f=geojson",
+      "reason": "Хост gisserver.kyivcity.gov.ua не резолвиться (NXDOMAIN); сервіс velomap відсутній на production-хості."
+    },
+    {
+      "id": "mental_help",
+      "dataset_title": "Дані про розміщення пунктів надання психологічної допомоги та соціальної підтримки",
+      "dataset_url": "https://data.gov.ua/dataset/4450a56d-8047-4009-bbc5-49bf9f83e3c6",
+      "resource_url": "https://gisserver.kyivcity.gov.ua/mayno/rest/services/KYIV_API/Mental_map/MapServer/0/query?where=1%3D1&outFields=*&outSR=4326&f=geojson",
+      "reason": "Хост gisserver.kyivcity.gov.ua не резолвиться (NXDOMAIN); сервіс Mental_map відсутній на production-хості."
+    },
+    {
+      "id": "road_closures",
+      "dataset_title": "Дані про перекриття та ремонти доріг у місті Києві",
+      "dataset_url": "https://data.gov.ua/dataset/b39c8c08-8c81-4305-aacf-e8e7baa2581b",
+      "resource_url": "https://gisserver.kyivcity.gov.ua/mayno/rest/services/KYIV_API/%D0%9F%D0%B5%D1%80%D0%B5%D0%BA%D1%80%D0%B8%D1%82%D1%82%D1%8F/MapServer/0/query?where=1%3D1&outFields=*&outSR=4326&f=geojson",
+      "reason": "Хост gisserver.kyivcity.gov.ua не резолвиться (NXDOMAIN); сервіс Перекриття відсутній на production-хості."
+    },
+    {
+      "id": "building_accessibility",
+      "dataset_title": "Дані про доступність будівель для осіб з інвалідністю та інших маломобільних груп населення",
+      "dataset_url": "https://data.gov.ua/dataset/c4e62e28-be19-452d-ad54-e807ef27fb49",
+      "resource_url": "https://gisserver.kyivcity.gov.ua/mayno/rest/services/KYIV_API/Map_of_avaibility/MapServer/...",
+      "reason": "Хост gisserver.kyivcity.gov.ua не резолвиться (NXDOMAIN); сервіс Map_of_avaibility відсутній на production-хості."
+    },
+    {
+      "id": "healthcare_facilities",
+      "dataset_title": "Окремого київського набору з координатами закладів охорони здоров'я не знайдено",
+      "dataset_url": null,
+      "resource_url": null,
+      "reason": "У каталозі data.gov.ua знайдено лише набори про медичне обладнання/ліки без координат; healthcareInstitutionsAccessibility входив би до недоступного сервісу Map_of_avaibility."
+    }
+  ],
+  "errors": []
+}

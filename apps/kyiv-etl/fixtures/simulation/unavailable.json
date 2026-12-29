@@ -1,0 +1,44 @@
+[
+  {
+    "id": "beaches",
+    "dataset_title": "Перелік муніципальних пляжів Києва",
+    "dataset_url": "https://data.gov.ua/dataset/01913668-a2ff-408a-ac62-e1293251a14d",
+    "resource_url": "https://gis.kyivcity.gov.ua/api/rest/services/%D0%9F%D0%BB%D1%8F%D0%B6%D1%96_%D1%82%D0%B0_%D0%B7%D0%BE%D0%BD%D0%B8_%D0%B2%D1%96%D0%B4%D0%BF%D0%BE%D1%87%D0%B8%D0%BD%D0%BA%D1%83/MapServer/0/query?...&f=geojson",
+    "reason": "HTTP 404 на production-хості gis.kyivcity.gov.ua; оригінальний хост gisserver.kyivcity.gov.ua не резолвиться (NXDOMAIN)."
+  },
+  {
+    "id": "bicycle_network",
+    "dataset_title": "Велосипедна мережа Києва",
+    "dataset_url": "https://data.gov.ua/dataset/d2e37023-5012-4b7c-a401-22f761340d4e",
+    "resource_url": "https://gisserver.kyivcity.gov.ua/mayno/rest/services/KYIV_API/velomap/MapServer/0/query?where=1%3D1&outFields=*&outSR=4326&f=geojson",
+    "reason": "Хост gisserver.kyivcity.gov.ua не резолвиться (NXDOMAIN); сервіс velomap відсутній на production-хості."
+  },
+  {
+    "id": "mental_help",
+    "dataset_title": "Дані про розміщення пунктів надання психологічної допомоги та соціальної підтримки",
+    "dataset_url": "https://data.gov.ua/dataset/4450a56d-8047-4009-bbc5-49bf9f83e3c6",
+    "resource_url": "https://gisserver.kyivcity.gov.ua/mayno/rest/services/KYIV_API/Mental_map/MapServer/0/query?where=1%3D1&outFields=*&outSR=4326&f=geojson",
+    "reason": "Хост gisserver.kyivcity.gov.ua не резолвиться (NXDOMAIN); сервіс Mental_map відсутній на production-хості."
+  },
+  {
+    "id": "road_closures",
+    "dataset_title": "Дані про перекриття та ремонти доріг у місті Києві",
+    "dataset_url": "https://data.gov.ua/dataset/b39c8c08-8c81-4305-aacf-e8e7baa2581b",
+    "resource_url": "https://gisserver.kyivcity.gov.ua/mayno/rest/services/KYIV_API/%D0%9F%D0%B5%D1%80%D0%B5%D0%BA%D1%80%D0%B8%D1%82%D1%82%D1%8F/MapServer/0/query?where=1%3D1&outFields=*&outSR=4326&f=geojson",
+    "reason": "Хост gisserver.kyivcity.gov.ua не резолвиться (NXDOMAIN); сервіс Перекриття відсутній на production-хості."
+  },
+  {
+    "id": "building_accessibility",
+    "dataset_title": "Дані про доступність будівель для осіб з інвалідністю та інших маломобільних груп населення",
+    "dataset_url": "https://data.gov.ua/dataset/c4e62e28-be19-452d-ad54-e807ef27fb49",
+    "resource_url": "https://gisserver.kyivcity.gov.ua/mayno/rest/services/KYIV_API/Map_of_avaibility/MapServer/...",
+    "reason": "Хост gisserver.kyivcity.gov.ua не резолвиться (NXDOMAIN); сервіс Map_of_avaibility відсутній на production-хості."
+  },
+  {
+    "id": "healthcare_facilities",
+    "dataset_title": "Окремого київського набору з координатами закладів охорони здоров'я не знайдено",
+    "dataset_url": null,
+    "resource_url": null,
+    "reason": "У каталозі data.gov.ua знайдено лише набори про медичне обладнання/ліки без координат; healthcareInstitutionsAccessibility входив би до недоступного сервісу Map_of_avaibility."
+  }
+]
