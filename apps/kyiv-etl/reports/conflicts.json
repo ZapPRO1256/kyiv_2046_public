@@ -1,0 +1,17 @@
+[
+  {
+    "type": "business_key_collision",
+    "field": "buildcode",
+    "value": "b0212062",
+    "rows": [
+      246,
+      247,
+      248
+    ],
+    "stable_keys": [
+      "bldg:gid:4d0083d6-23ab-417a-8b5c-4d63bc804b0c",
+      "bldg:gid:8b3897be-e2f0-4397-a254-0e591947191b",
+      "bldg:gid:fb80d3a2-bf59-46a7-9329-ef3f4228ddd8"
+    ]
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "row": 48,
+    "objectid": 39739,
+    "globalid": "{AA7DF6B0-8F97-425A-AF17-44DBB3C7A543}",
+    "errors": [
+      {
+        "loc": "lon",
+        "msg": "Value error, lon must be within [30.2, 30.8], got 30.811965973701252",
+        "type": "value_error"
+      }
+    ]
+  },
+  {
+    "row": 49,
+    "objectid": 39740,
+    "globalid": "{5A76E669-105B-4FAF-AF29-5FC0A5577023}",
+    "errors": [
+      {
+        "loc": "lon",
+        "msg": "Value error, lon must be within [30.2, 30.8], got 30.811864146112818",
+        "type": "value_error"
+      }
+    ]
+  },
+  {
+    "row": 50,
+    "objectid": 39741,
+    "globalid": "{17B50484-7281-4063-BC66-4DB22E6B0467}",
+    "errors": [
+      {
+        "loc": "lon",
+        "msg": "Value error, lon must be within [30.2, 30.8], got 30.812415284419536",
+        "type": "value_error"
+      }
+    ]
+  },
+  {
+    "row": 51,
+    "objectid": 39742,
+    "globalid": "{1FB4E43D-E4D9-4C7C-8534-B336387A33B4}",
+    "errors": [
+      {
+        "loc": "lon",
+        "msg": "Value error, lon must be within [30.2, 30.8], got 30.81264017126836",
+        "type": "value_error"
+      }
+    ]
+  },
+  {
+    "row": 52,
+    "objectid": 39743,
+    "globalid": "{A884435B-19A4-431F-A52F-5C564F82A351}",
+    "errors": [
+      {
+        "loc": "lon",
+        "msg": "Value error, lon must be within [30.2, 30.8], got 30.812458620341037",
+        "type": "value_error"
+      }
+    ]
+  }
+]
