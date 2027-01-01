@@ -1,164 +1,171 @@
-# Kyiv ETL — реальні дані Києва (укриття + simulation pack)
+# Kyiv ETL — будівлі Києва + simulation pack
 
-> **Статус:** виконано пункт 1 завдання — завантаження реального відкритого датасета та збереження його срізу.
-> Додатково зібрано розширений багатошаровий пакет даних для майбутніх симуляцій у `fixtures/simulation/`.
-> ETL-скрипт, тести та QA-аудит (`TEST_REPORT.md`) ще не додані — це наступні етапи.
+> **Статус:** виконано пункти 1–3 завдання: реальний датасет, ETL-скрипт,
+> офлайн-тести й QA-аудит. Додатково зібрано багатошаровий пакет для симуляцій.
+> Скринкаст і PR-опис залишаються ручними кроками поза репозиторієм.
 
 ## 1. Джерело даних
 
+Основна фікстура — **будівлі Києва**, а не укриття. Джерело:
+
 | Параметр | Значення |
 | --- | --- |
-| Назва набору | **Дані про розташування захисних споруд цивільного захисту** |
-| Розпорядник | Київська міська державна адміністрація (КМДА) |
-| Сторінка набору на data.gov.ua | <https://data.gov.ua/dataset/16026e7a-65dc-48cb-98ec-51fd702b8ef8> |
-| Ресурс | `shelters` — GeoJSON (JSON із координатами) |
-| Сторінка ресурсу | <https://data.gov.ua/dataset/16026e7a-65dc-48cb-98ec-51fd702b8ef8/resource/02ae92b7-f75a-4c87-9801-702df71adfc5> |
-| Кінцева точка завантаження | `https://gis.kyivcity.gov.ua/server/rest/services/KYIV_API/stiykist/MapServer/0/query?...&f=geojson` (повний URL — у розділі «Відтворення») |
-| **Дата завантаження** | **2026-12-29, 17:49 (Europe/Kyiv, UTC+02:00)** |
+| Назва набору | **Адресний реєстр** (КМДА) |
+| Сторінка набору на data.gov.ua | <https://data.gov.ua/dataset/f158362b-afad-40eb-b8f3-3f28e4296bb3> |
+| Шар | `KYIV_API/Адреси_полі`, `FeatureServer/0` «Будівлі» |
+| Формат | GeoJSON (`FeatureCollection`, полігони) |
+| **Дата завантаження повного шару** | **2026-12-29** (знімок simulation pack) |
+| Дата формування фікстури | 2027-01-01 |
 | Ліцензія | Creative Commons Attribution (CC BY 4.0) |
-| Останнє оновлення на порталі (на момент завантаження) | 2026-12-24 11:08 |
-| Частота оновлення | Частіше ніж раз на добу |
-| Обсяг повного набору на момент завантаження | 4 779 об'єктів (`features`), 4 423 983 байти |
-| SHA-256 повного файлу | `ff4ee307804697f2cf6be7b05881bb974005509b8da4d85644e53ad26d287bea` |
+| Обсяг повного шару | 211 403 об'єкти; 26 199 679 байт `.gz` (230 567 603 байти після розпакування) |
+| SHA-256 повного `.gz` | `2233d6dc392105252eb1b3354bbe687eff32ee600f010db0253c2bdbd1627514` |
+| Bbox повного шару | `lat 50.225826–50.585752`, `lon 30.241355–30.812621` |
 
-Джерело — офіційний портал відкритих даних України `data.gov.ua`, а не стороннє дзеркало.
-Дані завантажено через кінцеву точку API, опубліковану в ресурсі `shelters` цього набору.
+Шар будівель — частина офіційного міського GIS, пов'язаного з набором
+«Адресний реєстр». Повний знімок завантажується скриптом
+[`scripts/fetch_simulation_data.py`](scripts/fetch_simulation_data.py) і лежить у
+[`fixtures/simulation/buildings/buildings.geojson.gz`](fixtures/simulation/buildings/buildings.geojson.gz).
+ArcGIS-експорт використовує WGS84 (EPSG:4326) і `geometryPrecision=6` (~0,1 м).
 
 ## 2. Фікстура `fixtures/sample_raw.json`
 
 | Параметр | Значення |
 | --- | --- |
 | Файл | [`fixtures/sample_raw.json`](fixtures/sample_raw.json) |
-| Формат | GeoJSON `FeatureCollection` (JSON) |
+| Формат | GeoJSON `FeatureCollection` |
 | Кількість рядків | **250 об'єктів (`features`)** |
-| Зріз повного набору | об'єкти **1900–2149** включно (1-based, суцільний діапазон) |
-| Відповідність номерів | рядок 1 фікстури = об'єкт 1900 джерела; рядок 250 = об'єкт 2149 джерела |
-| SHA-256 фікстури | `6eb684aa7ac19f2b0db02caeffa51e97086a40f656ed4d5873f213ebb067b427` |
-| Розмір | 299 553 байти |
+| SHA-256 фікстури | `e647938e4014d09754399a87d45b254141f99ed547ec2c1d39accf059cf210fc` |
+| Розмір | 552 495 байт |
+| Метадані вибірки | [`fixtures/sample_raw.meta.json`](fixtures/sample_raw.meta.json) |
 
-**Що саме змінено:** лише (1) масив `features` скорочено до суцільного зрізу з 250 об'єктів
-та (2) JSON відформатовано з відступом для читабельності (джерело віддається одним рядком).
-Значення, ключі, вкладеність `geometry`/`properties` і порядок полів у кожному об'єкті
-збережено без змін. Кожен об'єкт фікстури перевірено порівнянням із відповідним об'єктом
-повного файлу (`==` після розбору JSON). Через переформатування SHA-256 фікстури
-відрізняється від SHA-256 повного файлу — це очікувано.
+**Як сформовано:** детермінована вибірка з повного шару. До неї включено всі
+5 будинків із центроїдом поза межами ETL, усі 28 значень `floors`, які не є
+цілим числом, усі 3 рядки з дубльованим `buildcode` і 1 рядок із порожнім
+`buildcode`. Решта 213 рядків рівномірно розподілені по шару. Значення
+`properties` і `geometry` не редагувалися; змінено лише склад масиву та
+форматування JSON. Фікстура успадковує `geometryPrecision=6` від експорту.
 
-### Чому саме такий зріз
+### Що вже видно у зрізі
 
-Повний набір оновлюється частіше ніж раз на добу, тому для відтворюваних тестів потрібен
-зафіксований знімок. Вибрано суцільний діапазон 1900–2149, бо він містить реальні аномалії,
-потрібні для подальшого QA-аудиту (порожні координати, `null` у критичних полях, рядкові
-«sentinel»-значення `"<Null>"`, дублікати адрес/координат), і при цьому не вимагає жодної
-правки даних. Рядки не «чистилися» і не перекладалися.
+| Рядок | objectid | Аномалія | Обробка ETL |
+| ---: | ---: | --- | --- |
+| 48–52 | 39739–39743 | Центроїд поза `lon ≤ 30.8` (30.8119–30.8126) | Відхилено, `rejected.json` |
+| 246–248 | 210903–210905 | Один `buildcode = b0212062`, різні `globalid`, `addrcode`, геометрія | Усі 3 прийнято; зафіксовано `business_key_collision` |
+| 249 | 210982 | `buildcode = null`, `globalid` є | Прийнято; ключ за `globalid` |
+| 10 | 8653 | `floors = "1-2-4"` | Прийнято; `floors = 4.0`, `floors_raw = "1-2-4"` |
+| 236 | 210642 | `floors = "підвал"` | Прийнято; `floors = null`, `floors_raw = "підвал"` |
+| 24 | 15956 | Порожні `ukrnamef`, `addrcode`, `floors` | Прийнято; поля `null` |
+| 1 | 1 | `district = null` (у шарі порожній для всіх) | Прийнято; `district = null` |
 
-### Що вже видно у зрізі (для наступного QA-аудиту)
+Повний розбір — у [`TEST_REPORT.md`](TEST_REPORT.md).
 
-| Рядок фікстури | Об'єкт джерела | Аномалія / фрагмент |
-| --- | --- | --- |
-| 1 | 1900 | `type: null`, `actual: null`, `working_time: null`, `type_ownership: null`, `owner: null`; при цьому `address` присутня |
-| 69 | 1968 | `address: null`; `type: "Вхід в станцію метро"`; `owner`, `tel`, `type_ownership`, `invalid` — `null` |
-| 94 | 1993 | `owner: "<Null>"`, `tel: "<Null>"`, `type_ownership: "<Null>"` — рядкові заглушки замість порожніх значень |
-| 120 | 2019 | `address: null`; `objectid: 107528` |
-| 210 | 2109 | `lat: null`, `long: null` у `properties`, хоча `geometry.coordinates` містить `[30.445468765000044, 50.372001467000075]`; `actual: null` |
-| 50 і 212 | 1949 і 2111 | повний дубль бізнес-полів (однакова адреса `вул. Борщагівська, 144`, однакові координати `50.446703, 30.450896`), але різні `objectid` (`107458` / `107619`) |
-| 54 і 244 | 1953 і 2143 | повний дубль бізнес-полів (адреса `б-р Чоколівський — вул. Ушинського`, координати `50.437375, 30.452881`), різні `objectid` (`107462` / `107651`) |
+## 3. ETL
 
-Додатково: у срезі 249 об'єктів із заповненими `lat`/`long` (діапазон
-`lat 50.34602–50.53693`, `long 30.279028–30.701586`), 1 — із порожніми; значення `type`
-не нормалізовані (`"Найпростіше укриття"` — 193, `"Найпростіші укриття"` — 9, `"Укриття"` — 6,
-`null` — 1). Це справжні особливості джерела, а не результат редагування.
+### Запуск
 
-## 2.1. Розширений пакет даних для симуляцій (`fixtures/simulation/`)
-
-Окремо від обов'язкової фікстури `sample_raw.json` зібрано багатошаровий пакет
-`fixtures/simulation/` — щоб потім відновлювати інфраструктуру Києва в симуляціях.
-Обов'язкова фікстура з 250 укриттів при цьому **не змінювалася**.
-
-Пакет охоплює:
-
-- **будівлі:** 211 403 полігони будівель і споруд, 46 740 адресних точок,
-  17 303 об'єкти комунальної власності, 47 329 записів адресного реєстру;
-- **транспорт:** GTFS Static (розклад, маршрути, зупинки, форми, trips),
-  зупинки, метро, фунікулер, Київська кільцева електричка, швидкісний трамвай,
-  паркувальні майданчики/місця/зони, пункти продажу транспортних карток;
-- **безпека:** 4 779 укриттів, 1 338 пунктів незламності;
-- **інфраструктура/благоустрій:** бювети, зелені зони, акти видалення зелених
-  насаджень, дитячі/спортивні майданчики, громадські вбиральні, контейнери,
-  полігони, зони вигулу тварин, кладовища;
-- **культура й освіта:** заклади культури, пам'ятки, дитячі садки (2026),
-  школи (2019), спортивні школи, заклади профосвіти;
-- **торгівля:** тимчасові споруди (CSV без координат) та об'єкти торгівлі
-  з координатами (GeoJSON, 1 247 точок).
-
-Не всі шари мають заповнені координати: частина CSV містить колонки `lat`/`lon`,
-але вони порожні. Перелік таких шарів, відсоток заповненості та аномалії
-(зокрема вихід окремих об'єктів за формальні межі ETL) описані в розділі
-«Відомі особливості та аномалії» у [`fixtures/simulation/README.md`](fixtures/simulation/README.md).
-
-Джерела й кількості описані у [`fixtures/simulation/README.md`](fixtures/simulation/README.md)
-та машинночитному [`fixtures/simulation/manifest.json`](fixtures/simulation/manifest.json).
-Основні джерела — сторінки `data.gov.ua`; окремі шари взяті з офіційного міського
-GIS і позначені в маніфесті як такі, що не мають окремої сторінки на `data.gov.ua`.
-Дата збору пакета — **2026-12-29 (Europe/Kyiv)**.
-
-Частина шарів недоступна станом на дату збору: пляжі, велосипедна мережа, пункти
-психологічної допомоги, перекриття доріг, доступність будівель. Причина — хост
-`gisserver.kyivcity.gov.ua` не резолвиться (NXDOMAIN), а відповідні сервіси відсутні
-на production-хості `gis.kyivcity.gov.ua`. Перелік із посиланнями на набори даних —
-у [`fixtures/simulation/unavailable.json`](fixtures/simulation/unavailable.json).
-
-ArcGIS-шари експортовані в WGS84 (EPSG:4326) з `geometryPrecision=6` (~0,1 м);
-статичні файли збережені як завантажені, великі — у `.gz`. Приклад читання:
-
-```python
-import gzip, json
-
-with gzip.open("fixtures/simulation/buildings/address_points.geojson.gz", "rt", encoding="utf-8") as f:
-    collection = json.load(f)
-```
-
-Повне завантаження пакета (потрібен інтернет; ідемпотентно перезаписує файли):
+З каталогу `apps/kyiv-etl`:
 
 ```powershell
-python scripts/fetch_simulation_data.py
+python -m pip install -r requirements.txt
+python -m etl.run --input fixtures/sample_raw.json --db data/kyiv.db --output-dir reports
 ```
 
-## 3. Відтворення завантаження
-
-Повний URL ресурсу (той самий, що на сторінці data.gov.ua):
+Очікуваний перший запуск:
 
 ```text
-https://gis.kyivcity.gov.ua/server/rest/services/KYIV_API/stiykist/MapServer/0/query?where=1%3D1&text=&objectIds=&time=&timeRelation=esriTimeRelationOverlaps&geometry=&geometryType=esriGeometryEnvelope&inSR=&spatialRel=esriSpatialRelIntersects&distance=&units=esriSRUnit_Meter&relationParam=&outFields=*&returnGeometry=true&returnTrueCurves=false&maxAllowableOffset=&geometryPrecision=&outSR=&havingClause=&returnIdsOnly=false&returnCountOnly=false&orderByFields=&groupByFieldsForStatistics=&outStatistics=&returnZ=false&returnM=false&gdbVersion=&historicMoment=&returnDistinctValues=false&resultOffset=&resultRecordCount=&resultType=none&returnExtentOnly=false&sqlFormat=none&datumTransformation=&parameterValues=&rangeValues=&quantizationParameters=&uniqueIds=&returnUniqueIdsOnly=false&featureEncoding=esriDefault&f=geojson
+total=250 inserted=245 updated=0 unchanged=0 rejected=5 conflicts=0 duplicates=0 business_key_collisions=1
 ```
 
-Приклад завантаження та отримання срізу (PowerShell + Python):
+Повторний запуск на тих самих даних:
+
+```text
+total=250 inserted=0 updated=0 unchanged=245 rejected=5 conflicts=0 duplicates=0 business_key_collisions=1
+```
+
+`data/kyiv.db` створюється автоматично і не комітиться. `reports/` містить
+`rejected.json`, `conflicts.json`, `summary.json`. За замовчуванням
+`--output-dir` — поточна директорія.
+
+### Що робить пайплайн
+
+- **Pydantic v2** (`etl/models.py`): обов'язкові `objectid`, геометрія (для
+  полігонів), обчислені/передані `lat`/`lon`, нормалізація рядків, `globalid`,
+  `floors`, адреси.
+- **Координати:** для полігонів береться центроїд (площинний, з відніманням
+  отворів); для точок — сама точка. Перевірка: `lat ∈ [50.2, 50.6]`,
+  `lon ∈ [30.2, 30.8]`.
+- **Стабільний ключ** (`etl/keys.py`): `bldg:gid:<globalid>` — `globalid`
+  унікальний у шарі. `objectid` — локальний і може змінюватися при
+  перепублікації, а `buildcode`/`addrcode` не гарантовано унікальні
+  (`buildcode` відсутній в 1 рядку і дубльований у 3; `addrcode` спільний для
+  багатьох будинків). Якщо `globalid` немає/некоректний, використовується
+  детермінований хеш нормалізованих `buildcode`, `addrcode`, адреси, назви,
+  центроїда й типу геометрії: `bldg:h:<32 hex>`.
+- **Конфлікти в одному файлі:** явна політика **last-wins** за стабільним
+  ключем. Кожна відмінна версія потрапляє в `conflicts.json` із номерами
+  рядків, полем-переможцем і списком змінених полів. Ідентичні дублікати
+  згортаються й рахуються окремо (`duplicates`). Дублікати `buildcode` не
+  вважаються конфліктом стабільного ключа: усі будинки зберігаються, а
+  колізія бізнес-коду пишеться як `business_key_collision`.
+- **Ідемпотентний UPSERT** у SQLite (`etl/db.py`): порівняння `content_hash`
+  (SHA-256 канонічного JSON нормалізованого запису, `attributes` і геометрії).
+  Однаковий хеш → `unchanged`, інший → `updated`, новий ключ → `inserted`.
+  Унікальний `PRIMARY KEY` гарантує відсутність дублів.
+- **Помилки файлу:** порожній, битий JSON/CSV або файл без записів → код
+  виходу 2, запис рівня файлу в `rejected.json`, БД не змінюється.
+- **Звіти:** `rejected.json` — список `{row, objectid, globalid, errors}`;
+  `conflicts.json` — список конфліктів/колізій; `summary.json` — лічильники.
+
+### Тести та лінти
 
 ```powershell
-Invoke-WebRequest -Uri '<повний URL вище>' -OutFile shelters_full.geojson
+python -m pytest
+python -m ruff check .
 ```
 
-```python
-import json
+11 тестів (реальна фікстура з двома прогонами, відбраковка, оновлення,
+конфлікт одного ключа, бізнес-колізія, fallback-ключ, CSV, битий JSON,
+порожній файл, битий CSV, CLI-зведення) проходять повністю офлайн.
 
-with open("shelters_full.geojson", encoding="utf-8") as f:
-    data = json.load(f)
+## 4. Розширений пакет для симуляцій
 
-slice_ = {"type": data["type"], "features": data["features"][1899:2149]}
-with open("apps/kyiv-etl/fixtures/sample_raw.json", "w", encoding="utf-8", newline="\n") as f:
-    json.dump(slice_, f, ensure_ascii=False, indent=2)
-    f.write("\n")
+Окремо від `sample_raw` зібрано 56 шарів у [`fixtures/simulation/`](fixtures/simulation/)
+(39,6 МіБ на диску): будівлі, адресні точки, комунальна власність, GTFS,
+зупинки, метро/фунікулер/електричка, паркування, укриття, пункти незламності,
+благоустрій, культура, освіта, торгівля. Каталог — у
+[`fixtures/simulation/README.md`](fixtures/simulation/README.md), машинні
+метадані — у [`manifest.json`](fixtures/simulation/manifest.json).
+
+Частина шарів недоступна (пляжі, велосипедна мережа, психологічна допомога,
+перекриття доріг, доступність будівель): хост `gisserver.kyivcity.gov.ua` не
+резолвиться (NXDOMAIN), а на production-хості цих сервісів немає. Перелік — у
+[`unavailable.json`](fixtures/simulation/unavailable.json).
+
+### Уніфікований зріз для майбутніх симуляцій
+
+[`fixtures/unified_sample.json`](fixtures/unified_sample.json) — похідний
+GeoJSON на 250 об'єктів із єдиною схемою: 160 будинків, 30 укриттів, 30 зупинок,
+10 спортивних майданчиків, 10 вбиралень, 10 контейнерних майданчиків. Опис
+полів, `uid`, `coord_status` і `attributes` — у
+[`fixtures/UNIFIED_SCHEMA.md`](fixtures/UNIFIED_SCHEMA.md). Це допоміжний
+артефакт, а не вхід ETL; сира фікстура залишається `sample_raw.json`.
+
+## 5. Відтворення даних
+
+```powershell
+python scripts/fetch_simulation_data.py   # повні шари, у т.ч. buildings
+python scripts/build_building_fixture.py  # sample_raw.json + meta
+python scripts/build_unified_sample.py    # unified_sample.json + meta
 ```
 
-Повний файл на момент завантаження мав 4 779 об'єктів і SHA-256
-`ff4ee307804697f2cf6be7b05881bb974005509b8da4d85644e53ad26d287bea`. Оскільки набір
-оновлюється щодня, під час повторного завантаження кількість об'єктів і хеш можуть
-відрізнятися.
+`fetch_simulation_data.py` використовує лише стандартну бібліотеку, робить
+retry і пише SHA-256/bbox у `manifest.json`. Повний шар будівель має
+211 403 об'єкти; під час повторного завантаження кількість і хеш можуть
+змінитися, бо набір оновлюється щодня.
 
-## 4. Наступні кроки (ще не реалізовано)
+## 6. Що залишилося поза репозиторієм
 
-- ETL-скрипт `etl/` з валідацією через Pydantic v2, детермінованим ключем, обробкою
-  конфліктів/дублікатів та ідемпотентним UPSERT у SQLite.
-- `TEST_REPORT.md` з розбором аномалій саме з цієї фікстури.
-- Офлайн-тести `pytest` і перевірка `ruff check`.
-- За потреби — окрема нормалізація багатошарового пакета `fixtures/simulation/`
-  (будівлі, транспорт, інфраструктура) для симуляцій.
+- 2–3-хвилинний скринкаст запуску ETL, аналізу аномалій і `pytest`.
+- PR із посиланням на Issue та скринкаст.
+- За потреби — окрема нормалізація багатошарового пакета для конкретної моделі
+  симуляції.
