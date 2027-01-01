@@ -126,7 +126,7 @@
         "https://data.gov.ua/dataset/f158362b-afad-40eb-b8f3-3f28e4296bb3"
       ],
       "resource_url": "https://gis.kyivcity.gov.ua/server/rest/services/KYIV_API/%D0%90%D0%B4%D1%80%D0%B5%D1%81%D0%B8_%D0%BF%D0%BE%D0%BB%D1%96/FeatureServer/0/query",
-      "note": "Шар 'Будівлі' — 211 403 полігони будівель і споруд з типом, поверховістю, матеріалом, станом, адресою та районом.",
+      "note": "Шар 'Будівлі' — 211 403 полігони будівель і споруд з типом, поверховістю, матеріалом, станом, адресою; поле district у цьому експорті порожнє для всіх записів. З цього шару сформовано fixtures/sample_raw.json (250 будинків).",
       "license": "CC BY 4.0",
       "fetched_at": "2026-12-29T18:51:37+02:00",
       "features_with_geometry": 211403,
@@ -983,7 +983,7 @@
         "https://data.gov.ua/dataset/16026e7a-65dc-48cb-98ec-51fd702b8ef8"
       ],
       "resource_url": "https://gis.kyivcity.gov.ua/server/rest/services/KYIV_API/stiykist/FeatureServer/0/query",
-      "note": "Повний шар укриттів (4 779). Зріз 250 рядків із нього лежить у fixtures/sample_raw.json.",
+      "note": "Повний шар укриттів (4 779).",
       "license": "CC BY 4.0",
       "fetched_at": "2026-12-29T18:51:37+02:00",
       "features_with_geometry": 4779,

@@ -103,8 +103,8 @@ def render() -> str:
     lines.append(
         "Багатошаровий знімок відкритих даних Києва для майбутніх симуляцій "
         "інфраструктури. Це **додатковий** пакет до обов'язкової фікстури "
-        "[`../sample_raw.json`](../sample_raw.json) (250 укриттів для ETL/QA); "
-        "сам `sample_raw.json` не змінювався."
+        "[`../sample_raw.json`](../sample_raw.json) (250 будинків для ETL/QA); "
+        "пакет не є входом ETL."
     )
     lines.append("")
     lines.append(

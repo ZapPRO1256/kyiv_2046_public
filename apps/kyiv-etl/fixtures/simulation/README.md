@@ -1,6 +1,6 @@
 # Kyiv simulation data pack
 
-Багатошаровий знімок відкритих даних Києва для майбутніх симуляцій інфраструктури. Це **додатковий** пакет до обов'язкової фікстури [`../sample_raw.json`](../sample_raw.json) (250 укриттів для ETL/QA); сам `sample_raw.json` не змінювався.
+Багатошаровий знімок відкритих даних Києва для майбутніх симуляцій інфраструктури. Це **додатковий** пакет до обов'язкової фікстури [`../sample_raw.json`](../sample_raw.json) (250 будинків для ETL/QA); пакет не є входом ETL.
 
 - Зібрано: **2026-12-29** (`2026-12-29T19:00:04+02:00`).
 - Джерел: **56**; недоступних шарів: **6**.
@@ -37,7 +37,7 @@ print(len(collection["features"]))
 | Файл | Записів | Розмір | Джерело | Примітка |
 | --- | ---: | ---: | --- | --- |
 | [buildings/address_points.geojson.gz](buildings/address_points.geojson.gz) | 46740 | 6.0 МіБ | [Адресний реєстр](https://data.gov.ua/dataset/f158362b-afad-40eb-b8f3-3f28e4296bb3) | Шар 'Повна адреса (геокодер)' — адресні точки з addrcode/buildcode, повною адресою та районом. |
-| [buildings/buildings.geojson.gz](buildings/buildings.geojson.gz) | 211403 | 25.0 МіБ | [Адресний реєстр](https://data.gov.ua/dataset/f158362b-afad-40eb-b8f3-3f28e4296bb3) | Шар 'Будівлі' — 211 403 полігони будівель і споруд з типом, поверховістю, матеріалом, станом, адресою та районом. |
+| [buildings/buildings.geojson.gz](buildings/buildings.geojson.gz) | 211403 | 25.0 МіБ | [Адресний реєстр](https://data.gov.ua/dataset/f158362b-afad-40eb-b8f3-3f28e4296bb3) | Шар 'Будівлі' — 211 403 полігони будівель і споруд з типом, поверховістю, матеріалом, станом, адресою; поле district у цьому експорті порожнє для всіх записів. З цього шару сформовано fixtures/sample_raw.json (250 будинків). |
 | [buildings/communal_property.csv.gz](buildings/communal_property.csv.gz) | 17303 | 985.1 КіБ | [Перелік об’єктів комунальної власності](https://data.gov.ua/dataset/cd8b20a0-cd11-41f0-b80c-9645f5f9cc67) | 17 303 об'єкти комунальної власності: власник, балансоутримувач, площа, призначення, стан. Без координат — прив'язується через адресу/ідентифікатор. |
 | [buildings/communal_property_schema.csv](buildings/communal_property_schema.csv) | 35 | 12.5 КіБ | [Перелік об’єктів комунальної власності](https://data.gov.ua/dataset/cd8b20a0-cd11-41f0-b80c-9645f5f9cc67) | Схема/словник полів для buildings.csv. |
 | [buildings/address_registry.csv.gz](buildings/address_registry.csv.gz) | 47329 | 486.9 КіБ | [Адресний реєстр](https://data.gov.ua/dataset/f158362b-afad-40eb-b8f3-3f28e4296bb3) | 47 329 записів адресного реєстру (рішення, статус, кадастровий номер). Без координат; геометрія — в address_points/buildings. |
@@ -79,7 +79,7 @@ GTFS-розклад, зупинки, метро, фунікулер, елект�
 
 | Файл | Записів | Розмір | Джерело | Примітка |
 | --- | ---: | ---: | --- | --- |
-| [safety/shelters.geojson.gz](safety/shelters.geojson.gz) | 4779 | 656.0 КіБ | [Дані про розташування захисних споруд цивільного захисту](https://data.gov.ua/dataset/16026e7a-65dc-48cb-98ec-51fd702b8ef8) | Повний шар укриттів (4 779). Зріз 250 рядків із нього лежить у fixtures/sample_raw.json. |
+| [safety/shelters.geojson.gz](safety/shelters.geojson.gz) | 4779 | 656.0 КіБ | [Дані про розташування захисних споруд цивільного захисту](https://data.gov.ua/dataset/16026e7a-65dc-48cb-98ec-51fd702b8ef8) | Повний шар укриттів (4 779). |
 | [safety/points_of_invincibility.geojson.gz](safety/points_of_invincibility.geojson.gz) | 1338 | 126.1 КіБ | [Дані про розташування пунктів обігріву (пунктів незламності) в місті Києві](https://data.gov.ua/dataset/d6750947-9a0a-4ad5-9f6a-0f5ba2c2a637) | Пункти обігріву / пункти незламності (1 338 точок). |
 
 ### Благоустрій та інфраструктура (`amenities/`)

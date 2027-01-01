@@ -1,0 +1,612 @@
+{
+  "generated_at": "2027-01-01T03:50:12+02:00",
+  "source_file": "apps/kyiv-etl/fixtures/simulation/buildings/buildings.geojson.gz",
+  "source_file_sha256": "2233d6dc392105252eb1b3354bbe687eff32ee600f010db0253c2bdbd1627514",
+  "source_feature_count": 211403,
+  "fixture_file": "apps/kyiv-etl/fixtures/sample_raw.json",
+  "fixture_sha256": "e647938e4014d09754399a87d45b254141f99ed547ec2c1d39accf059cf210fc",
+  "fixture_bytes": 552495,
+  "fixture_feature_count": 250,
+  "selection": "All 5 features with centroid outside [50.2,50.6]x[30.2,30.8], all 28 features with non-integer floors, all 3 rows sharing the duplicated buildcode b0212062, the 1 row with empty buildcode; the remaining 213 rows are evenly spaced across the full layer, skipping anchors.",
+  "anchor_count": 37,
+  "fill_count": 213,
+  "selected_source_features": [
+    1,
+    998,
+    1995,
+    2993,
+    3990,
+    4987,
+    5984,
+    6981,
+    7978,
+    8653,
+    8976,
+    9973,
+    10125,
+    10190,
+    10194,
+    10970,
+    11824,
+    11967,
+    12964,
+    13680,
+    13810,
+    13962,
+    14959,
+    15956,
+    16953,
+    17950,
+    18947,
+    19945,
+    20942,
+    21939,
+    22936,
+    23933,
+    24930,
+    25928,
+    26925,
+    27922,
+    28919,
+    29916,
+    30914,
+    31911,
+    32908,
+    33905,
+    34902,
+    35899,
+    36897,
+    37894,
+    38891,
+    39739,
+    39740,
+    39741,
+    39742,
+    39743,
+    39888,
+    40885,
+    41883,
+    42880,
+    43877,
+    44874,
+    45871,
+    46868,
+    47866,
+    48863,
+    49860,
+    50857,
+    51854,
+    52851,
+    53849,
+    54846,
+    55843,
+    56840,
+    56874,
+    57837,
+    58835,
+    59832,
+    60829,
+    61826,
+    62823,
+    63820,
+    64818,
+    65815,
+    66812,
+    67809,
+    68806,
+    69804,
+    70801,
+    71798,
+    72795,
+    73792,
+    74789,
+    75787,
+    76784,
+    77781,
+    78778,
+    79775,
+    80773,
+    81770,
+    82767,
+    83764,
+    84761,
+    85758,
+    86756,
+    87753,
+    88649,
+    88750,
+    89747,
+    90744,
+    91741,
+    92739,
+    93736,
+    94733,
+    95730,
+    96727,
+    97725,
+    98722,
+    99719,
+    100716,
+    101713,
+    102710,
+    103708,
+    104705,
+    105702,
+    106699,
+    107696,
+    108694,
+    109691,
+    110688,
+    111685,
+    112682,
+    113679,
+    114677,
+    115674,
+    116671,
+    117668,
+    118665,
+    119663,
+    120660,
+    120960,
+    121657,
+    122457,
+    122654,
+    123651,
+    124648,
+    125646,
+    126643,
+    127640,
+    128637,
+    129634,
+    130631,
+    131629,
+    132626,
+    133623,
+    134620,
+    135617,
+    136615,
+    137612,
+    138609,
+    139606,
+    140603,
+    141600,
+    142598,
+    143595,
+    144592,
+    145589,
+    146586,
+    146944,
+    147584,
+    148581,
+    149578,
+    150575,
+    150951,
+    151572,
+    152569,
+    153567,
+    154564,
+    155561,
+    156558,
+    157555,
+    158553,
+    159550,
+    160547,
+    161544,
+    162541,
+    163538,
+    164536,
+    165533,
+    166530,
+    167527,
+    168524,
+    169521,
+    170519,
+    171516,
+    172513,
+    173510,
+    174507,
+    175505,
+    176161,
+    176502,
+    177499,
+    178496,
+    179493,
+    180490,
+    181488,
+    182485,
+    183482,
+    184479,
+    185476,
+    186474,
+    187471,
+    188468,
+    189465,
+    190462,
+    191459,
+    192457,
+    192482,
+    193454,
+    194451,
+    195448,
+    196445,
+    197442,
+    198440,
+    199437,
+    200434,
+    201431,
+    202428,
+    203426,
+    204423,
+    205420,
+    206417,
+    207414,
+    208411,
+    209409,
+    210333,
+    210406,
+    210621,
+    210623,
+    210642,
+    210656,
+    210657,
+    210658,
+    210674,
+    210694,
+    210727,
+    210802,
+    210823,
+    210824,
+    210903,
+    210904,
+    210905,
+    210982,
+    211403
+  ],
+  "anchors": [
+    {
+      "fixture_row": 10,
+      "source_feature": 8653,
+      "objectid": 8653,
+      "globalid": "{42891763-D733-4492-9FAB-A77464FE1B06}",
+      "reasons": [
+        "non_integer_floors ('1-2-4')"
+      ]
+    },
+    {
+      "fixture_row": 13,
+      "source_feature": 10125,
+      "objectid": 10125,
+      "globalid": "{13B4ED1E-4003-4569-A4CD-B6059A871D49}",
+      "reasons": [
+        "non_integer_floors ('9-16')"
+      ]
+    },
+    {
+      "fixture_row": 14,
+      "source_feature": 10190,
+      "objectid": 10190,
+      "globalid": "{7211E02C-8F5C-4002-9A65-03C4B013352F}",
+      "reasons": [
+        "non_integer_floors ('6-8-9')"
+      ]
+    },
+    {
+      "fixture_row": 15,
+      "source_feature": 10194,
+      "objectid": 10194,
+      "globalid": "{D9DC35EC-F5B8-4E4E-9A8C-E77B4668D081}",
+      "reasons": [
+        "non_integer_floors ('7-9')"
+      ]
+    },
+    {
+      "fixture_row": 17,
+      "source_feature": 11824,
+      "objectid": 11824,
+      "globalid": "{28E73FBC-C2EB-4899-AF49-F9DE4E0B0912}",
+      "reasons": [
+        "non_integer_floors ('1-2')"
+      ]
+    },
+    {
+      "fixture_row": 20,
+      "source_feature": 13680,
+      "objectid": 13680,
+      "globalid": "{2D280D5D-6D4C-4C86-8809-05153EAF0CB8}",
+      "reasons": [
+        "non_integer_floors ('1-2')"
+      ]
+    },
+    {
+      "fixture_row": 21,
+      "source_feature": 13810,
+      "objectid": 13810,
+      "globalid": "{9F464B32-4D5F-4259-B298-F1AD342AA04A}",
+      "reasons": [
+        "non_integer_floors ('1-4')"
+      ]
+    },
+    {
+      "fixture_row": 48,
+      "source_feature": 39739,
+      "objectid": 39739,
+      "globalid": "{AA7DF6B0-8F97-425A-AF17-44DBB3C7A543}",
+      "reasons": [
+        "centroid_outside_strict_bounds (lat=50.564105, lon=30.811966)"
+      ]
+    },
+    {
+      "fixture_row": 49,
+      "source_feature": 39740,
+      "objectid": 39740,
+      "globalid": "{5A76E669-105B-4FAF-AF29-5FC0A5577023}",
+      "reasons": [
+        "centroid_outside_strict_bounds (lat=50.563876, lon=30.811864)"
+      ]
+    },
+    {
+      "fixture_row": 50,
+      "source_feature": 39741,
+      "objectid": 39741,
+      "globalid": "{17B50484-7281-4063-BC66-4DB22E6B0467}",
+      "reasons": [
+        "centroid_outside_strict_bounds (lat=50.564178, lon=30.812415)"
+      ]
+    },
+    {
+      "fixture_row": 51,
+      "source_feature": 39742,
+      "objectid": 39742,
+      "globalid": "{1FB4E43D-E4D9-4C7C-8534-B336387A33B4}",
+      "reasons": [
+        "centroid_outside_strict_bounds (lat=50.564109, lon=30.812640)"
+      ]
+    },
+    {
+      "fixture_row": 52,
+      "source_feature": 39743,
+      "objectid": 39743,
+      "globalid": "{A884435B-19A4-431F-A52F-5C564F82A351}",
+      "reasons": [
+        "centroid_outside_strict_bounds (lat=50.564014, lon=30.812459)"
+      ]
+    },
+    {
+      "fixture_row": 71,
+      "source_feature": 56874,
+      "objectid": 56874,
+      "globalid": "{7FA5E0A9-A97B-4266-BD79-8F5F9886B650}",
+      "reasons": [
+        "non_integer_floors ('2,7')"
+      ]
+    },
+    {
+      "fixture_row": 103,
+      "source_feature": 88649,
+      "objectid": 88649,
+      "globalid": "{340EC19B-604C-4F78-8AEA-8FCA7636F3A6}",
+      "reasons": [
+        "non_integer_floors ('13-23')"
+      ]
+    },
+    {
+      "fixture_row": 137,
+      "source_feature": 120960,
+      "objectid": 120960,
+      "globalid": "{47F0BD17-B623-46BB-BCFF-3CC0A74A345D}",
+      "reasons": [
+        "non_integer_floors ('1-2')"
+      ]
+    },
+    {
+      "fixture_row": 139,
+      "source_feature": 122457,
+      "objectid": 122457,
+      "globalid": "{A47981BB-E5B2-4735-A849-71921DBE2654}",
+      "reasons": [
+        "non_integer_floors ('15-17-19')"
+      ]
+    },
+    {
+      "fixture_row": 165,
+      "source_feature": 146944,
+      "objectid": 146944,
+      "globalid": "{758F37FE-5162-4903-A166-1BAF837CB55A}",
+      "reasons": [
+        "non_integer_floors ('1-2')"
+      ]
+    },
+    {
+      "fixture_row": 170,
+      "source_feature": 150951,
+      "objectid": 150951,
+      "globalid": "{36B5B8FE-5D15-4735-9F54-81217B8DEC71}",
+      "reasons": [
+        "non_integer_floors ('3-5')"
+      ]
+    },
+    {
+      "fixture_row": 196,
+      "source_feature": 176161,
+      "objectid": 176161,
+      "globalid": "{487DF6A5-2CA7-4CFA-902C-133026DCC13E}",
+      "reasons": [
+        "non_integer_floors ('8-10')"
+      ]
+    },
+    {
+      "fixture_row": 214,
+      "source_feature": 192482,
+      "objectid": 192482,
+      "globalid": "{0E9ACE8B-B7DD-4885-B68A-6E7F70A6FCD4}",
+      "reasons": [
+        "non_integer_floors ('2-3')"
+      ]
+    },
+    {
+      "fixture_row": 232,
+      "source_feature": 210333,
+      "objectid": 210333,
+      "globalid": "{086015AA-BA27-4899-AC35-A584C95817AA}",
+      "reasons": [
+        "non_integer_floors ('6-8-9-10')"
+      ]
+    },
+    {
+      "fixture_row": 234,
+      "source_feature": 210621,
+      "objectid": 210621,
+      "globalid": "{F488958F-F6FF-4A26-AFD1-6D7C43872606}",
+      "reasons": [
+        "non_integer_floors ('9,16')"
+      ]
+    },
+    {
+      "fixture_row": 235,
+      "source_feature": 210623,
+      "objectid": 210623,
+      "globalid": "{887AB1A4-2F7E-4D4A-8A87-EAAD1F9D1804}",
+      "reasons": [
+        "non_integer_floors ('6,9')"
+      ]
+    },
+    {
+      "fixture_row": 236,
+      "source_feature": 210642,
+      "objectid": 210642,
+      "globalid": "{72EEB413-85EE-4D2A-83E0-3D23DAFFAA2B}",
+      "reasons": [
+        "non_integer_floors ('підвал')"
+      ]
+    },
+    {
+      "fixture_row": 237,
+      "source_feature": 210656,
+      "objectid": 210656,
+      "globalid": "{BF79C5D7-823B-4789-AE13-BD6DC14CF7F8}",
+      "reasons": [
+        "non_integer_floors ('підвал')"
+      ]
+    },
+    {
+      "fixture_row": 238,
+      "source_feature": 210657,
+      "objectid": 210657,
+      "globalid": "{C28839BF-546F-48F1-9833-12F4F488C38A}",
+      "reasons": [
+        "non_integer_floors ('підвал')"
+      ]
+    },
+    {
+      "fixture_row": 239,
+      "source_feature": 210658,
+      "objectid": 210658,
+      "globalid": "{F14C0DDE-1622-495C-80EC-E57E94340B2F}",
+      "reasons": [
+        "non_integer_floors ('2;3')"
+      ]
+    },
+    {
+      "fixture_row": 240,
+      "source_feature": 210674,
+      "objectid": 210674,
+      "globalid": "{3418FCC0-3F01-4285-B0AF-3FDA8B236DB2}",
+      "reasons": [
+        "non_integer_floors ('1-9-18')"
+      ]
+    },
+    {
+      "fixture_row": 241,
+      "source_feature": 210694,
+      "objectid": 210694,
+      "globalid": "{BCCB5735-EAF7-4F39-9106-02A6871BC9B0}",
+      "reasons": [
+        "non_integer_floors ('8-9')"
+      ]
+    },
+    {
+      "fixture_row": 242,
+      "source_feature": 210727,
+      "objectid": 210727,
+      "globalid": "{243D4F1A-E42E-4A75-B6A2-00A0DE3D1187}",
+      "reasons": [
+        "non_integer_floors ('12,26')"
+      ]
+    },
+    {
+      "fixture_row": 243,
+      "source_feature": 210802,
+      "objectid": 210802,
+      "globalid": "{F1C790B7-916D-4EA9-B358-D002177BF021}",
+      "reasons": [
+        "non_integer_floors ('6-9')"
+      ]
+    },
+    {
+      "fixture_row": 244,
+      "source_feature": 210823,
+      "objectid": 210823,
+      "globalid": "{153EDB97-5C65-4840-A737-6A657426AC4B}",
+      "reasons": [
+        "non_integer_floors ('14-16')"
+      ]
+    },
+    {
+      "fixture_row": 245,
+      "source_feature": 210824,
+      "objectid": 210824,
+      "globalid": "{C883F469-78D8-419B-B1BB-C90F21D03AE9}",
+      "reasons": [
+        "non_integer_floors ('12-14-16')"
+      ]
+    },
+    {
+      "fixture_row": 246,
+      "source_feature": 210903,
+      "objectid": 210903,
+      "globalid": "{8B3897BE-E2F0-4397-A254-0E591947191B}",
+      "reasons": [
+        "duplicate_buildcode (b0212062)"
+      ]
+    },
+    {
+      "fixture_row": 247,
+      "source_feature": 210904,
+      "objectid": 210904,
+      "globalid": "{FB80D3A2-BF59-46A7-9329-EF3F4228DDD8}",
+      "reasons": [
+        "duplicate_buildcode (b0212062)"
+      ]
+    },
+    {
+      "fixture_row": 248,
+      "source_feature": 210905,
+      "objectid": 210905,
+      "globalid": "{4D0083D6-23AB-417A-8B5C-4D63BC804B0C}",
+      "reasons": [
+        "duplicate_buildcode (b0212062)"
+      ]
+    },
+    {
+      "fixture_row": 249,
+      "source_feature": 210982,
+      "objectid": 210982,
+      "globalid": "{8BD4F8C2-DD15-42AD-AEAE-2F374D41E49F}",
+      "reasons": [
+        "missing_buildcode"
+      ]
+    }
+  ],
+  "coordinate_reference": "EPSG:4326",
+  "strict_bounds": {
+    "lat": [
+      50.2,
+      50.6
+    ],
+    "lon": [
+      30.2,
+      30.8
+    ]
+  },
+  "source_export_note": "The source layer was exported from ArcGIS in WGS84 with geometryPrecision=6 (~0.1 m); the fixture inherits that export."
+}

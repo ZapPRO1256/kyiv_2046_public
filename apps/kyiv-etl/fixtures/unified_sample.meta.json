@@ -1,0 +1,62 @@
+{
+  "generated_at": "2027-01-01T03:51:04+02:00",
+  "schema_version": "1.0",
+  "description": "Derived unified sample across buildings, shelters, transport stops, sport playgrounds, public toilets and waste containers. One common properties schema; the original record is kept under properties.attributes.",
+  "source_files": [
+    {
+      "file": "apps/kyiv-etl/fixtures/simulation/buildings/buildings.geojson.gz",
+      "sha256": "2233d6dc392105252eb1b3354bbe687eff32ee600f010db0253c2bdbd1627514"
+    },
+    {
+      "file": "apps/kyiv-etl/fixtures/simulation/safety/shelters.geojson.gz",
+      "sha256": "77d681bbedbc62eb948f1498cce54a2b585d4f5251da0aaf2716e733ffecbbb4"
+    },
+    {
+      "file": "apps/kyiv-etl/fixtures/simulation/transport/stops.json.gz",
+      "sha256": "bb1bb72b7526e14523bf6a33e32c54ee13ade5d7ddd6d6285e0c28a96aa977c1"
+    },
+    {
+      "file": "apps/kyiv-etl/fixtures/simulation/amenities/playgrounds_sport.json",
+      "sha256": "af48b25ddadf2eae046b2dc901bb4a72e0427f7c4868779a1256f0cbc72efb27"
+    },
+    {
+      "file": "apps/kyiv-etl/fixtures/simulation/amenities/public_toilets.csv",
+      "sha256": "d2eb56e7ad12b675b93d1518687775b309d2d3fb7149462207f92d310f3ffd5e"
+    },
+    {
+      "file": "apps/kyiv-etl/fixtures/simulation/amenities/waste_containers.csv.gz",
+      "sha256": "f4a6950c43a2f3f898587b8be7c3a8b625e076480bb7914edc576bf9f81adf8c"
+    }
+  ],
+  "target_counts": {
+    "buildings": 160,
+    "shelters": 30,
+    "transport_stops": 30,
+    "playgrounds_sport": 10,
+    "public_toilets": 10,
+    "waste_containers": 10
+  },
+  "actual_counts": {
+    "buildings": 160,
+    "shelters": 30,
+    "transport_stops": 30,
+    "playgrounds_sport": 10,
+    "public_toilets": 10,
+    "waste_containers": 10
+  },
+  "feature_count": 250,
+  "selection": "Evenly spaced rows per source (160 buildings, 30 shelters, 30 stops, 10 sport playgrounds, 10 public toilets, 10 waste containers).",
+  "coordinate_reference": "EPSG:4326",
+  "strict_bounds": {
+    "lat": [
+      50.2,
+      50.6
+    ],
+    "lon": [
+      30.2,
+      30.8
+    ]
+  },
+  "fixture_sha256": "f0f8f4f152ee5378d83e9f73c59ec54ee49072dbde41f43ff6b5553beacbfdd0",
+  "fixture_bytes": 598949
+}

@@ -22,9 +22,10 @@ import time
 import urllib.parse
 import urllib.request
 import zipfile
+from collections.abc import Iterator
 from datetime import datetime
 from pathlib import Path
-from typing import Any, Iterator
+from typing import Any
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCES_PATH = ROOT / "scripts" / "simulation_sources.json"
@@ -74,7 +75,7 @@ def sha256_file(path: Path) -> str:
 
 
 def format_of(path: str) -> str:
-    name = path[:-3] if path.endswith(".gz") else path
+    name = path.removesuffix(".gz")
     return Path(name).suffix.lower().lstrip(".")
 
 
